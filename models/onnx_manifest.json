@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "imgsz": 640,
+  "ultralytics": "8.4.223",
+  "export": {
+    "format": "onnx",
+    "dynamic": true,
+    "simplify": true,
+    "opset": 17
+  },
+  "output": "float32[1, 4 + nc, N]: rows 0-3 = cx, cy, w, h in letterboxed input pixels; rows 4.. = class scores",
+  "models": [
+    {
+      "model_id": "B0",
+      "file": "B0.onnx",
+      "pt_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "onnx_sha256": "166de4f99b521b7598c317f97f33b11b3b3a15f0d26f4a2ec2359f96b904dc74",
+      "num_classes": 80,
+      "bytes": 10216678
+    },
+    {
+      "model_id": "F0",
+      "file": "F0.onnx",
+      "pt_sha256": "1c4ccd73c975a7f53bb59f2ed15099f5f75df04feb06e95835ed91514c314a23",
+      "onnx_sha256": "05ceea46d0364a297cbfa9a92943293154835c77b3a5ff4946a44a30fbf3945e",
+      "num_classes": 10,
+      "bytes": 10147589
+    },
+    {
+      "model_id": "F1",
+      "file": "F1.onnx",
+      "pt_sha256": "a7e1bef83e5d2abad65700c0ec7752ad5fe022a5be86b8c93ee20ef8f692dd75",
+      "onnx_sha256": "085563a203bd4eb4689be67c9fdc9ca3ccd5d488f4530f3eae8e73a1445a0317",
+      "num_classes": 10,
+      "bytes": 10147589
+    },
+    {
+      "model_id": "F2",
+      "file": "F2.onnx",
+      "pt_sha256": "af20f77226be87d591cd745f7dd647b20853e9ce9e8e7f4e1e683931715e9e13",
+      "onnx_sha256": "03745b1e08fbe9e527c8d43ee46be74496a4c2863035a598616c043453e6cd7e",
+      "num_classes": 10,
+      "bytes": 10147589
+    },
+    {
+      "model_id": "F3",
+      "file": "F3.onnx",
+      "pt_sha256": "16548a0c5e895b43dae1cea1e60b826ec35a4906becbfa0a35fd83408e87423b",
+      "onnx_sha256": "b48a61875f2e53692964b1023cdb1800f45852d20a2e6635c2fc3a39a8b7f6e0",
+      "num_classes": 10,
+      "bytes": 10147589
+    }
+  ],
+  "nms": {
+    "iou": 0.5,
+    "class_aware": true,
+    "max_det": 300
+  },
+  "letterbox": {
+    "stride": 32,
+    "pad_value": 114,
+    "resize": "bilinear (cv2.INTER_LINEAR)",
+    "input": "RGB / 255, NCHW"
+  }
+}
