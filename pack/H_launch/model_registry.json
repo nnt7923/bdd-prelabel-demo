@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "class_names": [
+    "pedestrian",
+    "rider",
+    "car",
+    "truck",
+    "bus",
+    "train",
+    "motorcycle",
+    "bicycle",
+    "traffic light",
+    "traffic sign"
+  ],
+  "coco_category_id_rule": "class_id + 1",
+  "imgsz": 640,
+  "models": [
+    {
+      "model_id": "B0",
+      "role": "reference: pretrained COCO, not fine-tuned on BDD",
+      "weights": "../weights/B0_yolo26n.pt",
+      "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "output_mapping": {
+        "0": 0,
+        "1": 7,
+        "2": 2,
+        "3": 6,
+        "5": 4,
+        "6": 5,
+        "7": 3,
+        "9": 8,
+        "11": 9
+      },
+      "label_filter_threshold": null,
+      "suggested_prelabel_conf": 0.1,
+      "provenance": "Ultralytics yolo26n.pt; identical file used to initialise F0-F3"
+    },
+    {
+      "model_id": "F0",
+      "role": "baseline: all teacher boxes",
+      "weights": "../weights/F0_last.pt",
+      "sha256": "1c4ccd73c975a7f53bb59f2ed15099f5f75df04feb06e95835ed91514c314a23",
+      "output_mapping": null,
+      "label_filter_threshold": null,
+      "suggested_prelabel_conf": 0.5,
+      "provenance": {
+        "init": "B0 sha 9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+        "teacher": "t1_rtdetrl_trial (RT-DETR-L trial, sha e703d8b1…)",
+        "train_data": "U 20,000 images, pseudo-labels only",
+        "seed": 0,
+        "epochs": 10,
+        "optimizer_steps": 3582,
+        "checkpoint": "last.pt",
+        "train_platform": "Kaggle",
+        "libraries": {
+          "torch": "2.11.0+cu130",
+          "ultralytics": "8.4.223"
+        }
+      }
+    },
+    {
+      "model_id": "F1",
+      "role": "student, teacher boxes conf >= 0.3",
+      "weights": "../weights/F1_last.pt",
+      "sha256": "a7e1bef83e5d2abad65700c0ec7752ad5fe022a5be86b8c93ee20ef8f692dd75",
+      "output_mapping": null,
+      "label_filter_threshold": 0.3,
+      "suggested_prelabel_conf": 0.3,
+      "provenance": {
+        "init": "B0 sha 9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+        "teacher": "t1_rtdetrl_trial (RT-DETR-L trial, sha e703d8b1…)",
+        "train_data": "U 20,000 images, pseudo-labels only",
+        "seed": 0,
+        "epochs": 10,
+        "optimizer_steps": 3582,
+        "checkpoint": "last.pt",
+        "train_platform": "Kaggle",
+        "libraries": {
+          "torch": "2.11.0+cu130",
+          "ultralytics": "8.4.223"
+        }
+      }
+    },
+    {
+      "model_id": "F2",
+      "role": "student, teacher boxes conf >= 0.5",
+      "weights": "../weights/F2_last.pt",
+      "sha256": "af20f77226be87d591cd745f7dd647b20853e9ce9e8e7f4e1e683931715e9e13",
+      "output_mapping": null,
+      "label_filter_threshold": 0.5,
+      "suggested_prelabel_conf": 0.15,
+      "provenance": {
+        "init": "B0 sha 9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+        "teacher": "t1_rtdetrl_trial (RT-DETR-L trial, sha e703d8b1…)",
+        "train_data": "U 20,000 images, pseudo-labels only",
+        "seed": 0,
+        "epochs": 10,
+        "optimizer_steps": 3575,
+        "checkpoint": "last.pt",
+        "train_platform": "Kaggle",
+        "libraries": {
+          "torch": "2.11.0+cu130",
+          "ultralytics": "8.4.223"
+        }
+      }
+    },
+    {
+      "model_id": "F3",
+      "role": "student, teacher boxes conf >= 0.7",
+      "weights": "../weights/F3_last.pt",
+      "sha256": "16548a0c5e895b43dae1cea1e60b826ec35a4906becbfa0a35fd83408e87423b",
+      "output_mapping": null,
+      "label_filter_threshold": 0.7,
+      "suggested_prelabel_conf": 0.05,
+      "provenance": {
+        "init": "B0 sha 9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+        "teacher": "t1_rtdetrl_trial (RT-DETR-L trial, sha e703d8b1…)",
+        "train_data": "U 20,000 images, pseudo-labels only",
+        "seed": 0,
+        "epochs": 10,
+        "optimizer_steps": 3526,
+        "checkpoint": "last.pt",
+        "train_platform": "Kaggle",
+        "libraries": {
+          "torch": "2.11.0+cu130",
+          "ultralytics": "8.4.223"
+        }
+      }
+    }
+  ]
+}

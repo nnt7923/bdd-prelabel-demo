@@ -1,0 +1,3188 @@
+{
+  "config": {
+    "matching": {
+      "iou_ok": 0.75,
+      "iou_match": 0.5,
+      "iou_redraw_min": 0.1,
+      "ioa_ignore": 0.5
+    },
+    "tau_grid": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9
+    ],
+    "main_profile": "default",
+    "profiles": {
+      "fast": {
+        "verify": 1.0,
+        "adjust": 2.0,
+        "reclass": 1.5,
+        "delete": 0.8,
+        "draw": 7.0,
+        "image": 0.0
+      },
+      "default": {
+        "verify": 1.6,
+        "adjust": 3.5,
+        "reclass": 2.0,
+        "delete": 1.0,
+        "draw": 7.0,
+        "image": 0.0
+      },
+      "slow": {
+        "verify": 3.0,
+        "adjust": 7.0,
+        "reclass": 3.0,
+        "delete": 2.0,
+        "draw": 25.5,
+        "image": 0.0
+      }
+    }
+  },
+  "splits": {
+    "V": {
+      "images": 10000,
+      "gt_boxes": 185526,
+      "scratch_s": {
+        "fast": 1298682.0,
+        "default": 1298682.0,
+        "slow": 4730913.0
+      },
+      "models": {
+        "F0": {
+          "0.05": {
+            "ops": {
+              "accept": 62732,
+              "adjust": 72580,
+              "reclass": 1337,
+              "reclass_adjust": 5066,
+              "redraw": 40472,
+              "delete_fp": 1818208,
+              "ignored_pred": 0,
+              "missing": 3339
+            },
+            "seconds": {
+              "fast": 2021249.5,
+              "default": 2550295.2,
+              "slow": 5585467.5
+            }
+          },
+          "0.1": {
+            "ops": {
+              "accept": 62396,
+              "adjust": 71212,
+              "reclass": 1397,
+              "reclass_adjust": 4793,
+              "redraw": 40577,
+              "delete_fp": 1230344,
+              "ignored_pred": 0,
+              "missing": 5151
+            },
+            "seconds": {
+              "fast": 1560523.8,
+              "default": 1969248.1,
+              "slow": 4445699.0
+            }
+          },
+          "0.15": {
+            "ops": {
+              "accept": 62020,
+              "adjust": 69630,
+              "reclass": 1452,
+              "reclass_adjust": 4469,
+              "redraw": 40442,
+              "delete_fp": 903362,
+              "ignored_pred": 0,
+              "missing": 7513
+            },
+            "seconds": {
+              "fast": 1309827.7000000002,
+              "default": 1649909.5,
+              "slow": 3832976.5
+            }
+          },
+          "0.2": {
+            "ops": {
+              "accept": 61566,
+              "adjust": 67721,
+              "reclass": 1509,
+              "reclass_adjust": 4152,
+              "redraw": 40006,
+              "delete_fp": 685311,
+              "ignored_pred": 0,
+              "missing": 10572
+            },
+            "seconds": {
+              "fast": 1148103.1,
+              "default": 1440746.1,
+              "slow": 3445165.0
+            }
+          },
+          "0.25": {
+            "ops": {
+              "accept": 60945,
+              "adjust": 65568,
+              "reclass": 1581,
+              "reclass_adjust": 3833,
+              "redraw": 39073,
+              "delete_fp": 527671,
+              "ignored_pred": 0,
+              "missing": 14526
+            },
+            "seconds": {
+              "fast": 1036456.2,
+              "default": 1293180.5,
+              "slow": 3185146.5
+            }
+          },
+          "0.3": {
+            "ops": {
+              "accept": 60188,
+              "adjust": 63112,
+              "reclass": 1649,
+              "reclass_adjust": 3417,
+              "redraw": 37552,
+              "delete_fp": 408255,
+              "ignored_pred": 0,
+              "missing": 19608
+            },
+            "seconds": {
+              "fast": 957610.6,
+              "default": 1185211.3,
+              "slow": 3010659.0
+            }
+          },
+          "0.35": {
+            "ops": {
+              "accept": 59254,
+              "adjust": 60141,
+              "reclass": 1683,
+              "reclass_adjust": 2898,
+              "redraw": 35696,
+              "delete_fp": 314177,
+              "ignored_pred": 0,
+              "missing": 25854
+            },
+            "seconds": {
+              "fast": 902951.9,
+              "default": 1105327.9,
+              "slow": 2902049.0
+            }
+          },
+          "0.4": {
+            "ops": {
+              "accept": 58177,
+              "adjust": 56661,
+              "reclass": 1690,
+              "reclass_adjust": 2379,
+              "redraw": 33170,
+              "delete_fp": 239200,
+              "ignored_pred": 0,
+              "missing": 33449
+            },
+            "seconds": {
+              "fast": 866589.5,
+              "default": 1046564.2,
+              "slow": 2843542.5
+            }
+          },
+          "0.45": {
+            "ops": {
+              "accept": 56711,
+              "adjust": 52387,
+              "reclass": 1723,
+              "reclass_adjust": 1862,
+              "redraw": 30013,
+              "delete_fp": 178502,
+              "ignored_pred": 0,
+              "missing": 42830
+            },
+            "seconds": {
+              "fast": 847299.5,
+              "default": 1006195.1,
+              "slow": 2835157.5
+            }
+          },
+          "0.5": {
+            "ops": {
+              "accept": 54601,
+              "adjust": 46831,
+              "reclass": 1965,
+              "reclass_adjust": 1448,
+              "redraw": 25951,
+              "delete_fp": 129451,
+              "ignored_pred": 0,
+              "missing": 54730
+            },
+            "seconds": {
+              "fast": 845367.1,
+              "default": 983333.1,
+              "slow": 2880164.5
+            }
+          },
+          "0.55": {
+            "ops": {
+              "accept": 51272,
+              "adjust": 39191,
+              "reclass": 2580,
+              "reclass_adjust": 1115,
+              "redraw": 20626,
+              "delete_fp": 90257,
+              "ignored_pred": 0,
+              "missing": 70742
+            },
+            "seconds": {
+              "fast": 865708.9,
+              "default": 980955.2,
+              "slow": 2998693.0
+            }
+          },
+          "0.6": {
+            "ops": {
+              "accept": 46839,
+              "adjust": 29390,
+              "reclass": 3343,
+              "reclass_adjust": 846,
+              "redraw": 13739,
+              "delete_fp": 62168,
+              "ignored_pred": 0,
+              "missing": 91369
+            },
+            "seconds": {
+              "fast": 910076.1000000001,
+              "default": 1000809.4,
+              "slow": 3196804.0
+            }
+          },
+          "0.65": {
+            "ops": {
+              "accept": 41145,
+              "adjust": 18979,
+              "reclass": 3950,
+              "reclass_adjust": 614,
+              "redraw": 7766,
+              "delete_fp": 44238,
+              "ignored_pred": 0,
+              "missing": 113072
+            },
+            "seconds": {
+              "fast": 974646.2,
+              "default": 1041405.5,
+              "slow": 3459655.0
+            }
+          },
+          "0.7": {
+            "ops": {
+              "accept": 35013,
+              "adjust": 10461,
+              "reclass": 4209,
+              "reclass_adjust": 417,
+              "redraw": 4430,
+              "delete_fp": 32050,
+              "ignored_pred": 0,
+              "missing": 130996
+            },
+            "seconds": {
+              "fast": 1040874.0,
+              "default": 1087807.8,
+              "slow": 3721386.0
+            }
+          },
+          "0.75": {
+            "ops": {
+              "accept": 28599,
+              "adjust": 5285,
+              "reclass": 4344,
+              "reclass_adjust": 294,
+              "redraw": 2978,
+              "delete_fp": 22605,
+              "ignored_pred": 0,
+              "missing": 144026
+            },
+            "seconds": {
+              "fast": 1096208.4,
+              "default": 1129171.9,
+              "slow": 3938532.0
+            }
+          },
+          "0.8": {
+            "ops": {
+              "accept": 21814,
+              "adjust": 2322,
+              "reclass": 4145,
+              "reclass_adjust": 155,
+              "redraw": 2158,
+              "delete_fp": 14554,
+              "ignored_pred": 0,
+              "missing": 154932
+            },
+            "seconds": {
+              "fast": 1146217.6,
+              "default": 1168513.9,
+              "slow": 4134900.0
+            }
+          },
+          "0.85": {
+            "ops": {
+              "accept": 14802,
+              "adjust": 686,
+              "reclass": 3366,
+              "reclass_adjust": 61,
+              "redraw": 1328,
+              "delete_fp": 7590,
+              "ignored_pred": 0,
+              "missing": 165283
+            },
+            "seconds": {
+              "fast": 1194847.9,
+              "default": 1208346.7,
+              "slow": 4326332.5
+            }
+          },
+          "0.9": {
+            "ops": {
+              "accept": 7743,
+              "adjust": 128,
+              "reclass": 1771,
+              "reclass_adjust": 14,
+              "redraw": 409,
+              "delete_fp": 1813,
+              "ignored_pred": 0,
+              "missing": 175461
+            },
+            "seconds": {
+              "fast": 1243572.1,
+              "default": 1249767.8,
+              "slow": 4518707.0
+            }
+          }
+        },
+        "F1": {
+          "0.05": {
+            "ops": {
+              "accept": 64092,
+              "adjust": 64225,
+              "reclass": 1207,
+              "reclass_adjust": 2927,
+              "redraw": 36188,
+              "delete_fp": 289082,
+              "ignored_pred": 0,
+              "missing": 16887
+            },
+            "seconds": {
+              "fast": 836338.0,
+              "default": 1042642.2,
+              "slow": 2678694.5
+            }
+          },
+          "0.1": {
+            "ops": {
+              "accept": 63186,
+              "adjust": 60833,
+              "reclass": 1220,
+              "reclass_adjust": 2516,
+              "redraw": 33306,
+              "delete_fp": 177586,
+              "ignored_pred": 0,
+              "missing": 24465
+            },
+            "seconds": {
+              "fast": 768598.6,
+              "default": 945580.1,
+              "slow": 2539153.5
+            }
+          },
+          "0.15": {
+            "ops": {
+              "accept": 62379,
+              "adjust": 58122,
+              "reclass": 1255,
+              "reclass_adjust": 2229,
+              "redraw": 30707,
+              "delete_fp": 124481,
+              "ignored_pred": 0,
+              "missing": 30834
+            },
+            "seconds": {
+              "fast": 743244.4,
+              "default": 903977.9,
+              "slow": 2499717.5
+            }
+          },
+          "0.2": {
+            "ops": {
+              "accept": 61660,
+              "adjust": 55398,
+              "reclass": 1277,
+              "reclass_adjust": 1974,
+              "redraw": 28385,
+              "delete_fp": 91879,
+              "ignored_pred": 0,
+              "missing": 36832
+            },
+            "seconds": {
+              "fast": 734010.7,
+              "default": 882743.0,
+              "slow": 2499898.5
+            }
+          },
+          "0.25": {
+            "ops": {
+              "accept": 60870,
+              "adjust": 52642,
+              "reclass": 1293,
+              "reclass_adjust": 1753,
+              "redraw": 26026,
+              "delete_fp": 69311,
+              "ignored_pred": 0,
+              "missing": 42942
+            },
+            "seconds": {
+              "fast": 733274.6,
+              "default": 871979.5,
+              "slow": 2521871.0
+            }
+          },
+          "0.3": {
+            "ops": {
+              "accept": 59947,
+              "adjust": 49835,
+              "reclass": 1297,
+              "reclass_adjust": 1539,
+              "redraw": 23678,
+              "delete_fp": 52331,
+              "ignored_pred": 0,
+              "missing": 49230
+            },
+            "seconds": {
+              "fast": 738112.2,
+              "default": 867761.2,
+              "slow": 2559139.0
+            }
+          },
+          "0.35": {
+            "ops": {
+              "accept": 59022,
+              "adjust": 46838,
+              "reclass": 1275,
+              "reclass_adjust": 1311,
+              "redraw": 21059,
+              "delete_fp": 39205,
+              "ignored_pred": 0,
+              "missing": 56021
+            },
+            "seconds": {
+              "fast": 746970.2,
+              "default": 867952.7,
+              "slow": 2607935.0
+            }
+          },
+          "0.4": {
+            "ops": {
+              "accept": 57930,
+              "adjust": 43529,
+              "reclass": 1264,
+              "reclass_adjust": 1113,
+              "redraw": 18300,
+              "delete_fp": 29005,
+              "ignored_pred": 0,
+              "missing": 63390
+            },
+            "seconds": {
+              "fast": 760453.5,
+              "default": 872824.0,
+              "slow": 2671120.0
+            }
+          },
+          "0.45": {
+            "ops": {
+              "accept": 56711,
+              "adjust": 39587,
+              "reclass": 1217,
+              "reclass_adjust": 896,
+              "redraw": 15419,
+              "delete_fp": 20840,
+              "ignored_pred": 0,
+              "missing": 71696
+            },
+            "seconds": {
+              "fast": 779658.7,
+              "default": 882718.1,
+              "slow": 2753803.5
+            }
+          },
+          "0.5": {
+            "ops": {
+              "accept": 55122,
+              "adjust": 35024,
+              "reclass": 1156,
+              "reclass_adjust": 695,
+              "redraw": 12317,
+              "delete_fp": 14635,
+              "ignored_pred": 0,
+              "missing": 81212
+            },
+            "seconds": {
+              "fast": 805601.1,
+              "default": 898568.7,
+              "slow": 2859845.5
+            }
+          },
+          "0.55": {
+            "ops": {
+              "accept": 53194,
+              "adjust": 29675,
+              "reclass": 1084,
+              "reclass_adjust": 518,
+              "redraw": 9103,
+              "delete_fp": 10153,
+              "ignored_pred": 0,
+              "missing": 91952
+            },
+            "seconds": {
+              "fast": 838772.8,
+              "default": 920630.9,
+              "slow": 2991153.5
+            }
+          },
+          "0.6": {
+            "ops": {
+              "accept": 50840,
+              "adjust": 23807,
+              "reclass": 994,
+              "reclass_adjust": 391,
+              "redraw": 6055,
+              "delete_fp": 7063,
+              "ignored_pred": 0,
+              "missing": 103439
+            },
+            "seconds": {
+              "fast": 878265.9,
+              "default": 948383.0,
+              "slow": 3144394.0
+            }
+          },
+          "0.65": {
+            "ops": {
+              "accept": 47826,
+              "adjust": 17849,
+              "reclass": 885,
+              "reclass_adjust": 248,
+              "redraw": 3652,
+              "delete_fp": 4875,
+              "ignored_pred": 0,
+              "missing": 115066
+            },
+            "seconds": {
+              "fast": 923567.1,
+              "default": 981680.1,
+              "slow": 3317919.0
+            }
+          },
+          "0.7": {
+            "ops": {
+              "accept": 43957,
+              "adjust": 12417,
+              "reclass": 765,
+              "reclass_adjust": 159,
+              "redraw": 2047,
+              "delete_fp": 3131,
+              "ignored_pred": 0,
+              "missing": 126181
+            },
+            "seconds": {
+              "fast": 972233.4,
+              "default": 1018969.2,
+              "slow": 3502845.0
+            }
+          },
+          "0.75": {
+            "ops": {
+              "accept": 39365,
+              "adjust": 7465,
+              "reclass": 611,
+              "reclass_adjust": 95,
+              "redraw": 956,
+              "delete_fp": 1901,
+              "ignored_pred": 0,
+              "missing": 137034
+            },
+            "seconds": {
+              "fast": 1023759.6,
+              "default": 1059643.0,
+              "slow": 3697592.0
+            }
+          },
+          "0.8": {
+            "ops": {
+              "accept": 33193,
+              "adjust": 3577,
+              "reclass": 459,
+              "reclass_adjust": 41,
+              "redraw": 343,
+              "delete_fp": 984,
+              "ignored_pred": 0,
+              "missing": 147913
+            },
+            "seconds": {
+              "fast": 1080032.6,
+              "default": 1105890.8,
+              "slow": 3909587.0
+            }
+          },
+          "0.85": {
+            "ops": {
+              "accept": 24992,
+              "adjust": 1216,
+              "reclass": 291,
+              "reclass_adjust": 10,
+              "redraw": 94,
+              "delete_fp": 347,
+              "ignored_pred": 0,
+              "missing": 158923
+            },
+            "seconds": {
+              "fast": 1141367.3,
+              "default": 1158440.2,
+              "slow": 4140276.5
+            }
+          },
+          "0.9": {
+            "ops": {
+              "accept": 14719,
+              "adjust": 203,
+              "reclass": 121,
+              "reclass_adjust": 1,
+              "redraw": 16,
+              "delete_fp": 45,
+              "ignored_pred": 0,
+              "missing": 170466
+            },
+            "seconds": {
+              "fast": 1208732.8,
+              "default": 1217943.4,
+              "slow": 4393364.0
+            }
+          }
+        },
+        "F2": {
+          "0.05": {
+            "ops": {
+              "accept": 61931,
+              "adjust": 54277,
+              "reclass": 1484,
+              "reclass_adjust": 2087,
+              "redraw": 29118,
+              "delete_fp": 102673,
+              "ignored_pred": 0,
+              "missing": 36629
+            },
+            "seconds": {
+              "fast": 745677.3,
+              "default": 895525.6,
+              "slow": 2531184.5
+            }
+          },
+          "0.1": {
+            "ops": {
+              "accept": 60815,
+              "adjust": 49784,
+              "reclass": 1482,
+              "reclass_adjust": 1709,
+              "redraw": 24362,
+              "delete_fp": 58600,
+              "ignored_pred": 0,
+              "missing": 47374
+            },
+            "seconds": {
+              "fast": 737109.1,
+              "default": 869025.5,
+              "slow": 2547661.0
+            }
+          },
+          "0.15": {
+            "ops": {
+              "accept": 59865,
+              "adjust": 46277,
+              "reclass": 1447,
+              "reclass_adjust": 1455,
+              "redraw": 20787,
+              "delete_fp": 39120,
+              "ignored_pred": 0,
+              "missing": 55695
+            },
+            "seconds": {
+              "fast": 742981.6,
+              "default": 863931.0,
+              "slow": 2592530.0
+            }
+          },
+          "0.2": {
+            "ops": {
+              "accept": 59028,
+              "adjust": 43088,
+              "reclass": 1429,
+              "reclass_adjust": 1286,
+              "redraw": 17862,
+              "delete_fp": 27885,
+              "ignored_pred": 0,
+              "missing": 62833
+            },
+            "seconds": {
+              "fast": 753311.1,
+              "default": 865795.8,
+              "slow": 2645063.5
+            }
+          },
+          "0.25": {
+            "ops": {
+              "accept": 58130,
+              "adjust": 40111,
+              "reclass": 1405,
+              "reclass_adjust": 1108,
+              "redraw": 15356,
+              "delete_fp": 20545,
+              "ignored_pred": 0,
+              "missing": 69416
+            },
+            "seconds": {
+              "fast": 766462.3,
+              "default": 871605.5,
+              "slow": 2703950.0
+            }
+          },
+          "0.3": {
+            "ops": {
+              "accept": 57121,
+              "adjust": 37156,
+              "reclass": 1380,
+              "reclass_adjust": 968,
+              "redraw": 13159,
+              "delete_fp": 15315,
+              "ignored_pred": 0,
+              "missing": 75742
+            },
+            "seconds": {
+              "fast": 781977.2,
+              "default": 880304.6,
+              "slow": 2769198.5
+            }
+          },
+          "0.35": {
+            "ops": {
+              "accept": 56044,
+              "adjust": 34205,
+              "reclass": 1355,
+              "reclass_adjust": 840,
+              "redraw": 11162,
+              "delete_fp": 11520,
+              "ignored_pred": 0,
+              "missing": 81920
+            },
+            "seconds": {
+              "fast": 799146.1,
+              "default": 890973.9,
+              "slow": 2838987.0
+            }
+          },
+          "0.4": {
+            "ops": {
+              "accept": 54928,
+              "adjust": 31227,
+              "reclass": 1335,
+              "reclass_adjust": 704,
+              "redraw": 9270,
+              "delete_fp": 8687,
+              "ignored_pred": 0,
+              "missing": 88062
+            },
+            "seconds": {
+              "fast": 817538.1,
+              "default": 903002.3,
+              "slow": 2912298.0
+            }
+          },
+          "0.45": {
+            "ops": {
+              "accept": 53613,
+              "adjust": 28175,
+              "reclass": 1290,
+              "reclass_adjust": 587,
+              "redraw": 7444,
+              "delete_fp": 6492,
+              "ignored_pred": 0,
+              "missing": 94417
+            },
+            "seconds": {
+              "fast": 838128.3,
+              "default": 917164.8,
+              "slow": 2993131.5
+            }
+          },
+          "0.5": {
+            "ops": {
+              "accept": 52152,
+              "adjust": 24885,
+              "reclass": 1255,
+              "reclass_adjust": 472,
+              "redraw": 5862,
+              "delete_fp": 4874,
+              "ignored_pred": 0,
+              "missing": 100900
+            },
+            "seconds": {
+              "fast": 861379.3,
+              "default": 933716.7,
+              "slow": 3083039.0
+            }
+          },
+          "0.55": {
+            "ops": {
+              "accept": 50447,
+              "adjust": 21386,
+              "reclass": 1194,
+              "reclass_adjust": 365,
+              "redraw": 4386,
+              "delete_fp": 3637,
+              "ignored_pred": 0,
+              "missing": 107748
+            },
+            "seconds": {
+              "fast": 887643.9,
+              "default": 952922.7,
+              "slow": 3183738.0
+            }
+          },
+          "0.6": {
+            "ops": {
+              "accept": 48424,
+              "adjust": 17723,
+              "reclass": 1063,
+              "reclass_adjust": 279,
+              "redraw": 3074,
+              "delete_fp": 2603,
+              "ignored_pred": 0,
+              "missing": 114963
+            },
+            "seconds": {
+              "fast": 917241.6,
+              "default": 975105.4,
+              "slow": 3296609.5
+            }
+          },
+          "0.65": {
+            "ops": {
+              "accept": 45908,
+              "adjust": 14093,
+              "reclass": 920,
+              "reclass_adjust": 202,
+              "redraw": 2086,
+              "delete_fp": 1903,
+              "ignored_pred": 0,
+              "missing": 122317
+            },
+            "seconds": {
+              "fast": 950193.2,
+              "default": 1000539.3,
+              "slow": 3421409.5
+            }
+          },
+          "0.7": {
+            "ops": {
+              "accept": 42666,
+              "adjust": 10305,
+              "reclass": 765,
+              "reclass_adjust": 129,
+              "redraw": 1243,
+              "delete_fp": 1315,
+              "ignored_pred": 0,
+              "missing": 130418
+            },
+            "seconds": {
+              "fast": 988548.4,
+              "default": 1030757.6,
+              "slow": 3566189.5
+            }
+          },
+          "0.75": {
+            "ops": {
+              "accept": 38680,
+              "adjust": 6680,
+              "reclass": 593,
+              "reclass_adjust": 86,
+              "redraw": 635,
+              "delete_fp": 823,
+              "ignored_pred": 0,
+              "missing": 138852
+            },
+            "seconds": {
+              "fast": 1030805.9,
+              "default": 1064794.0,
+              "slow": 3725273.5
+            }
+          },
+          "0.8": {
+            "ops": {
+              "accept": 32983,
+              "adjust": 3564,
+              "reclass": 438,
+              "reclass_adjust": 42,
+              "redraw": 256,
+              "delete_fp": 431,
+              "ignored_pred": 0,
+              "missing": 148243
+            },
+            "seconds": {
+              "fast": 1080957.6,
+              "default": 1106533.8,
+              "slow": 3913729.5
+            }
+          },
+          "0.85": {
+            "ops": {
+              "accept": 25233,
+              "adjust": 1283,
+              "reclass": 272,
+              "reclass_adjust": 17,
+              "redraw": 84,
+              "delete_fp": 158,
+              "ignored_pred": 0,
+              "missing": 158637
+            },
+            "seconds": {
+              "fast": 1139507.1,
+              "default": 1156789.8,
+              "slow": 4133535.5
+            }
+          },
+          "0.9": {
+            "ops": {
+              "accept": 15063,
+              "adjust": 215,
+              "reclass": 113,
+              "reclass_adjust": 2,
+              "redraw": 22,
+              "delete_fp": 29,
+              "ignored_pred": 0,
+              "missing": 170111
+            },
+            "seconds": {
+              "fast": 1206641.3,
+              "default": 1216072.3,
+              "slow": 4385546.5
+            }
+          }
+        },
+        "F3": {
+          "0.05": {
+            "ops": {
+              "accept": 56402,
+              "adjust": 31435,
+              "reclass": 1418,
+              "reclass_adjust": 1172,
+              "redraw": 12229,
+              "delete_fp": 25066,
+              "ignored_pred": 0,
+              "missing": 82870
+            },
+            "seconds": {
+              "fast": 821030.0,
+              "default": 912535.7,
+              "slow": 2904839.5
+            }
+          },
+          "0.1": {
+            "ops": {
+              "accept": 54784,
+              "adjust": 26650,
+              "reclass": 1371,
+              "reclass_adjust": 883,
+              "redraw": 8600,
+              "delete_fp": 13811,
+              "ignored_pred": 0,
+              "missing": 93238
+            },
+            "seconds": {
+              "fast": 844025.8,
+              "default": 923804.9,
+              "slow": 3005536.0
+            }
+          },
+          "0.15": {
+            "ops": {
+              "accept": 53481,
+              "adjust": 23533,
+              "reclass": 1300,
+              "reclass_adjust": 713,
+              "redraw": 6549,
+              "delete_fp": 9139,
+              "ignored_pred": 0,
+              "missing": 99950
+            },
+            "seconds": {
+              "fast": 863035.9,
+              "default": 935637.6,
+              "slow": 3083304.5
+            }
+          },
+          "0.2": {
+            "ops": {
+              "accept": 52327,
+              "adjust": 21085,
+              "reclass": 1262,
+              "reclass_adjust": 593,
+              "redraw": 5129,
+              "delete_fp": 6618,
+              "ignored_pred": 0,
+              "missing": 105130
+            },
+            "seconds": {
+              "fast": 879676.1,
+              "default": 946866.2,
+              "slow": 3149390.5
+            }
+          },
+          "0.25": {
+            "ops": {
+              "accept": 51234,
+              "adjust": 19078,
+              "reclass": 1227,
+              "reclass_adjust": 510,
+              "redraw": 4146,
+              "delete_fp": 5007,
+              "ignored_pred": 0,
+              "missing": 109331
+            },
+            "seconds": {
+              "fast": 894676.9,
+              "default": 957498.4,
+              "slow": 3207998.5
+            }
+          },
+          "0.3": {
+            "ops": {
+              "accept": 50213,
+              "adjust": 17285,
+              "reclass": 1193,
+              "reclass_adjust": 437,
+              "redraw": 3388,
+              "delete_fp": 3906,
+              "ignored_pred": 0,
+              "missing": 113010
+            },
+            "seconds": {
+              "fast": 908723.2,
+              "default": 967707.8,
+              "slow": 3262320.0
+            }
+          },
+          "0.35": {
+            "ops": {
+              "accept": 49140,
+              "adjust": 15599,
+              "reclass": 1166,
+              "reclass_adjust": 368,
+              "redraw": 2764,
+              "delete_fp": 3049,
+              "ignored_pred": 0,
+              "missing": 116489
+            },
+            "seconds": {
+              "fast": 922796.4,
+              "default": 978160.5,
+              "slow": 3316368.5
+            }
+          },
+          "0.4": {
+            "ops": {
+              "accept": 48086,
+              "adjust": 14036,
+              "reclass": 1131,
+              "reclass_adjust": 318,
+              "redraw": 2214,
+              "delete_fp": 2372,
+              "ignored_pred": 0,
+              "missing": 119741
+            },
+            "seconds": {
+              "fast": 936321.3,
+              "default": 988345.6,
+              "slow": 3368107.5
+            }
+          },
+          "0.45": {
+            "ops": {
+              "accept": 46907,
+              "adjust": 12558,
+              "reclass": 1085,
+              "reclass_adjust": 265,
+              "redraw": 1783,
+              "delete_fp": 1827,
+              "ignored_pred": 0,
+              "missing": 122928
+            },
+            "seconds": {
+              "fast": 950443.0,
+              "default": 999218.7,
+              "slow": 3421882.5
+            }
+          },
+          "0.5": {
+            "ops": {
+              "accept": 45627,
+              "adjust": 11130,
+              "reclass": 1039,
+              "reclass_adjust": 218,
+              "redraw": 1406,
+              "delete_fp": 1385,
+              "ignored_pred": 0,
+              "missing": 126106
+            },
+            "seconds": {
+              "fast": 965025.3,
+              "default": 1010610.2,
+              "slow": 3477226.0
+            }
+          },
+          "0.55": {
+            "ops": {
+              "accept": 44248,
+              "adjust": 9713,
+              "reclass": 960,
+              "reclass_adjust": 170,
+              "redraw": 1089,
+              "delete_fp": 1035,
+              "ignored_pred": 0,
+              "missing": 129346
+            },
+            "seconds": {
+              "fast": 980453.2,
+              "default": 1022816.3,
+              "slow": 3535655.5
+            }
+          },
+          "0.6": {
+            "ops": {
+              "accept": 42676,
+              "adjust": 8332,
+              "reclass": 869,
+              "reclass_adjust": 121,
+              "redraw": 827,
+              "delete_fp": 766,
+              "ignored_pred": 0,
+              "missing": 132701
+            },
+            "seconds": {
+              "fast": 997037.4,
+              "default": 1036136.1,
+              "slow": 3598319.0
+            }
+          },
+          "0.65": {
+            "ops": {
+              "accept": 40722,
+              "adjust": 6875,
+              "reclass": 770,
+              "reclass_adjust": 96,
+              "redraw": 588,
+              "delete_fp": 572,
+              "ignored_pred": 0,
+              "missing": 136475
+            },
+            "seconds": {
+              "fast": 1016332.0,
+              "default": 1051886.7,
+              "slow": 3670987.5
+            }
+          },
+          "0.7": {
+            "ops": {
+              "accept": 38360,
+              "adjust": 5436,
+              "reclass": 652,
+              "reclass_adjust": 73,
+              "redraw": 382,
+              "delete_fp": 379,
+              "ignored_pred": 0,
+              "missing": 140623
+            },
+            "seconds": {
+              "fast": 1038109.3,
+              "default": 1069903.5,
+              "slow": 3752967.5
+            }
+          },
+          "0.75": {
+            "ops": {
+              "accept": 35502,
+              "adjust": 3889,
+              "reclass": 511,
+              "reclass_adjust": 41,
+              "redraw": 243,
+              "delete_fp": 244,
+              "ignored_pred": 0,
+              "missing": 145340
+            },
+            "seconds": {
+              "fast": 1063660.6,
+              "default": 1091230.2,
+              "slow": 3849012.5
+            }
+          },
+          "0.8": {
+            "ops": {
+              "accept": 31597,
+              "adjust": 2317,
+              "reclass": 395,
+              "reclass_adjust": 23,
+              "redraw": 136,
+              "delete_fp": 147,
+              "ignored_pred": 0,
+              "missing": 151058
+            },
+            "seconds": {
+              "fast": 1095488.4,
+              "default": 1118222.2,
+              "slow": 3968438.0
+            }
+          },
+          "0.85": {
+            "ops": {
+              "accept": 25550,
+              "adjust": 1049,
+              "reclass": 259,
+              "reclass_adjust": 11,
+              "redraw": 52,
+              "delete_fp": 64,
+              "ignored_pred": 0,
+              "missing": 158605
+            },
+            "seconds": {
+              "fast": 1138766.8,
+              "default": 1155845.0,
+              "slow": 4130865.5
+            }
+          },
+          "0.9": {
+            "ops": {
+              "accept": 16617,
+              "adjust": 242,
+              "reclass": 133,
+              "reclass_adjust": 0,
+              "redraw": 16,
+              "delete_fp": 18,
+              "ignored_pred": 0,
+              "missing": 168518
+            },
+            "seconds": {
+              "fast": 1197065.7,
+              "default": 1207472.2,
+              "slow": 4349629.0
+            }
+          }
+        },
+        "B0": {
+          "0.05": {
+            "ops": {
+              "accept": 38260,
+              "adjust": 31833,
+              "reclass": 2670,
+              "reclass_adjust": 2765,
+              "redraw": 28976,
+              "delete_fp": 65492,
+              "ignored_pred": 0,
+              "missing": 81022
+            },
+            "seconds": {
+              "fast": 961168.9,
+              "default": 1057633.0,
+              "slow": 3367156.0
+            }
+          },
+          "0.1": {
+            "ops": {
+              "accept": 36431,
+              "adjust": 24340,
+              "reclass": 2169,
+              "reclass_adjust": 1655,
+              "redraw": 17635,
+              "delete_fp": 24733,
+              "ignored_pred": 0,
+              "missing": 103296
+            },
+            "seconds": {
+              "fast": 974568.4,
+              "default": 1045805.1,
+              "slow": 3471206.5
+            }
+          },
+          "0.15": {
+            "ops": {
+              "accept": 34854,
+              "adjust": 19295,
+              "reclass": 1939,
+              "reclass_adjust": 1098,
+              "redraw": 11086,
+              "delete_fp": 12336,
+              "ignored_pred": 0,
+              "missing": 117254
+            },
+            "seconds": {
+              "fast": 997313.1,
+              "default": 1055017.9,
+              "slow": 3575938.0
+            }
+          },
+          "0.2": {
+            "ops": {
+              "accept": 33507,
+              "adjust": 15522,
+              "reclass": 1786,
+              "reclass_adjust": 822,
+              "redraw": 7196,
+              "delete_fp": 7327,
+              "ignored_pred": 0,
+              "missing": 126693
+            },
+            "seconds": {
+              "fast": 1018948.4,
+              "default": 1067777.2,
+              "slow": 3665968.5
+            }
+          },
+          "0.25": {
+            "ops": {
+              "accept": 32184,
+              "adjust": 12525,
+              "reclass": 1676,
+              "reclass_adjust": 602,
+              "redraw": 4697,
+              "delete_fp": 4676,
+              "ignored_pred": 0,
+              "missing": 133842
+            },
+            "seconds": {
+              "fast": 1039126.4,
+              "default": 1081140.9,
+              "slow": 3746765.5
+            }
+          },
+          "0.3": {
+            "ops": {
+              "accept": 30749,
+              "adjust": 10084,
+              "reclass": 1594,
+              "reclass_adjust": 452,
+              "redraw": 3007,
+              "delete_fp": 3146,
+              "ignored_pred": 0,
+              "missing": 139640
+            },
+            "seconds": {
+              "fast": 1058341.4,
+              "default": 1094848.4,
+              "slow": 3821941.5
+            }
+          },
+          "0.35": {
+            "ops": {
+              "accept": 29309,
+              "adjust": 8013,
+              "reclass": 1529,
+              "reclass_adjust": 333,
+              "redraw": 1940,
+              "delete_fp": 2146,
+              "ignored_pred": 0,
+              "missing": 144402
+            },
+            "seconds": {
+              "fast": 1076456.8,
+              "default": 1108309.4,
+              "slow": 3891828.0
+            }
+          },
+          "0.4": {
+            "ops": {
+              "accept": 27745,
+              "adjust": 6300,
+              "reclass": 1445,
+              "reclass_adjust": 243,
+              "redraw": 1233,
+              "delete_fp": 1466,
+              "ignored_pred": 0,
+              "missing": 148560
+            },
+            "seconds": {
+              "fast": 1094073.2,
+              "default": 1121918.5,
+              "slow": 3959219.5
+            }
+          },
+          "0.45": {
+            "ops": {
+              "accept": 26003,
+              "adjust": 4807,
+              "reclass": 1314,
+              "reclass_adjust": 175,
+              "redraw": 768,
+              "delete_fp": 974,
+              "ignored_pred": 0,
+              "missing": 152459
+            },
+            "seconds": {
+              "fast": 1112183.1,
+              "default": 1136350.8,
+              "slow": 4028122.5
+            }
+          },
+          "0.5": {
+            "ops": {
+              "accept": 24056,
+              "adjust": 3505,
+              "reclass": 1184,
+              "reclass_adjust": 117,
+              "redraw": 472,
+              "delete_fp": 601,
+              "ignored_pred": 0,
+              "missing": 156192
+            },
+            "seconds": {
+              "fast": 1130757.9,
+              "default": 1151489.6,
+              "slow": 4098503.0
+            }
+          },
+          "0.55": {
+            "ops": {
+              "accept": 21849,
+              "adjust": 2475,
+              "reclass": 979,
+              "reclass_adjust": 85,
+              "redraw": 261,
+              "delete_fp": 399,
+              "ignored_pred": 0,
+              "missing": 159877
+            },
+            "seconds": {
+              "fast": 1150059.0,
+              "default": 1167672.4,
+              "slow": 4171498.0
+            }
+          },
+          "0.6": {
+            "ops": {
+              "accept": 19489,
+              "adjust": 1588,
+              "reclass": 759,
+              "reclass_adjust": 59,
+              "redraw": 141,
+              "delete_fp": 245,
+              "ignored_pred": 0,
+              "missing": 163490
+            },
+            "seconds": {
+              "fast": 1169735.8,
+              "default": 1184385.9,
+              "slow": 4245812.5
+            }
+          },
+          "0.65": {
+            "ops": {
+              "accept": 16661,
+              "adjust": 943,
+              "reclass": 549,
+              "reclass_adjust": 32,
+              "redraw": 65,
+              "delete_fp": 159,
+              "ignored_pred": 0,
+              "missing": 167276
+            },
+            "seconds": {
+              "fast": 1191048.7,
+              "default": 1202843.1,
+              "slow": 4326194.5
+            }
+          },
+          "0.7": {
+            "ops": {
+              "accept": 13653,
+              "adjust": 515,
+              "reclass": 377,
+              "reclass_adjust": 13,
+              "redraw": 26,
+              "delete_fp": 83,
+              "ignored_pred": 0,
+              "missing": 170942
+            },
+            "seconds": {
+              "fast": 1212157.2,
+              "default": 1221357.8,
+              "slow": 4405727.0
+            }
+          },
+          "0.75": {
+            "ops": {
+              "accept": 10401,
+              "adjust": 268,
+              "reclass": 245,
+              "reclass_adjust": 5,
+              "redraw": 15,
+              "delete_fp": 35,
+              "ignored_pred": 0,
+              "missing": 174592
+            },
+            "seconds": {
+              "fast": 1233611.0,
+              "default": 1240396.1,
+              "slow": 4486442.5
+            }
+          },
+          "0.8": {
+            "ops": {
+              "accept": 7131,
+              "adjust": 124,
+              "reclass": 123,
+              "reclass_adjust": 1,
+              "redraw": 8,
+              "delete_fp": 10,
+              "ignored_pred": 0,
+              "missing": 178139
+            },
+            "seconds": {
+              "fast": 1254610.4,
+              "default": 1259142.1,
+              "slow": 4565424.5
+            }
+          },
+          "0.85": {
+            "ops": {
+              "accept": 3796,
+              "adjust": 52,
+              "reclass": 51,
+              "reclass_adjust": 1,
+              "redraw": 1,
+              "delete_fp": 3,
+              "ignored_pred": 0,
+              "missing": 181625
+            },
+            "seconds": {
+              "fast": 1275365.2,
+              "default": 1277749.1,
+              "slow": 4643386.0
+            }
+          },
+          "0.9": {
+            "ops": {
+              "accept": 1043,
+              "adjust": 9,
+              "reclass": 14,
+              "reclass_adjust": 0,
+              "redraw": 0,
+              "delete_fp": 1,
+              "ignored_pred": 0,
+              "missing": 184460
+            },
+            "seconds": {
+              "fast": 1292302.8,
+              "default": 1292949.3,
+              "slow": 4706966.0
+            }
+          }
+        }
+      }
+    },
+    "A500": {
+      "images": 500,
+      "gt_boxes": 9216,
+      "scratch_s": {
+        "fast": 64512.0,
+        "default": 64512.0,
+        "slow": 235008.0
+      },
+      "models": {
+        "F0": {
+          "0.05": {
+            "ops": {
+              "accept": 3247,
+              "adjust": 3689,
+              "reclass": 65,
+              "reclass_adjust": 230,
+              "redraw": 1866,
+              "delete_fp": 90967,
+              "ignored_pred": 0,
+              "missing": 119
+            },
+            "seconds": {
+              "fast": 99688.90000000001,
+              "default": 126229.7,
+              "slow": 274342.5
+            }
+          },
+          "0.1": {
+            "ops": {
+              "accept": 3230,
+              "adjust": 3611,
+              "reclass": 69,
+              "reclass_adjust": 222,
+              "redraw": 1874,
+              "delete_fp": 61934,
+              "ignored_pred": 0,
+              "missing": 210
+            },
+            "seconds": {
+              "fast": 76966.9,
+              "default": 97561.5,
+              "slow": 218152.0
+            }
+          },
+          "0.15": {
+            "ops": {
+              "accept": 3207,
+              "adjust": 3542,
+              "reclass": 74,
+              "reclass_adjust": 216,
+              "redraw": 1869,
+              "delete_fp": 45607,
+              "ignored_pred": 0,
+              "missing": 308
+            },
+            "seconds": {
+              "fast": 64377.799999999996,
+              "default": 81579.2,
+              "slow": 187262.5
+            }
+          },
+          "0.2": {
+            "ops": {
+              "accept": 3179,
+              "adjust": 3464,
+              "reclass": 85,
+              "reclass_adjust": 200,
+              "redraw": 1846,
+              "delete_fp": 34681,
+              "ignored_pred": 0,
+              "missing": 442
+            },
+            "seconds": {
+              "fast": 56172.100000000006,
+              "default": 71023.4,
+              "slow": 167438.0
+            }
+          },
+          "0.25": {
+            "ops": {
+              "accept": 3146,
+              "adjust": 3362,
+              "reclass": 85,
+              "reclass_adjust": 195,
+              "redraw": 1813,
+              "delete_fp": 26672,
+              "ignored_pred": 0,
+              "missing": 615
+            },
+            "seconds": {
+              "fast": 50464.0,
+              "default": 63524.1,
+              "slow": 154061.0
+            }
+          },
+          "0.3": {
+            "ops": {
+              "accept": 3106,
+              "adjust": 3215,
+              "reclass": 82,
+              "reclass_adjust": 181,
+              "redraw": 1772,
+              "delete_fp": 20556,
+              "ignored_pred": 0,
+              "missing": 860
+            },
+            "seconds": {
+              "fast": 46578.899999999994,
+              "default": 58133.6,
+              "slow": 145651.0
+            }
+          },
+          "0.35": {
+            "ops": {
+              "accept": 3070,
+              "adjust": 3052,
+              "reclass": 88,
+              "reclass_adjust": 152,
+              "redraw": 1678,
+              "delete_fp": 15815,
+              "ignored_pred": 0,
+              "missing": 1176
+            },
+            "seconds": {
+              "fast": 43810.4,
+              "default": 54077.0,
+              "slow": 140121.0
+            }
+          },
+          "0.4": {
+            "ops": {
+              "accept": 3012,
+              "adjust": 2876,
+              "reclass": 80,
+              "reclass_adjust": 123,
+              "redraw": 1574,
+              "delete_fp": 12129,
+              "ignored_pred": 0,
+              "missing": 1551
+            },
+            "seconds": {
+              "fast": 42151.899999999994,
+              "default": 51299.7,
+              "slow": 137731.5
+            }
+          },
+          "0.45": {
+            "ops": {
+              "accept": 2933,
+              "adjust": 2657,
+              "reclass": 82,
+              "reclass_adjust": 105,
+              "redraw": 1420,
+              "delete_fp": 9027,
+              "ignored_pred": 0,
+              "missing": 2019
+            },
+            "seconds": {
+              "fast": 41168.1,
+              "default": 49253.8,
+              "slow": 137282.5
+            }
+          },
+          "0.5": {
+            "ops": {
+              "accept": 2839,
+              "adjust": 2346,
+              "reclass": 90,
+              "reclass_adjust": 75,
+              "redraw": 1212,
+              "delete_fp": 6472,
+              "ignored_pred": 0,
+              "missing": 2654
+            },
+            "seconds": {
+              "fast": 41137.7,
+              "default": 48091.9,
+              "slow": 139910.0
+            }
+          },
+          "0.55": {
+            "ops": {
+              "accept": 2660,
+              "adjust": 1964,
+              "reclass": 118,
+              "reclass_adjust": 52,
+              "redraw": 963,
+              "delete_fp": 4586,
+              "ignored_pred": 0,
+              "missing": 3459
+            },
+            "seconds": {
+              "fast": 42340.2,
+              "default": 48155.0,
+              "slow": 146461.0
+            }
+          },
+          "0.6": {
+            "ops": {
+              "accept": 2436,
+              "adjust": 1442,
+              "reclass": 159,
+              "reclass_adjust": 34,
+              "redraw": 668,
+              "delete_fp": 3173,
+              "ignored_pred": 0,
+              "missing": 4477
+            },
+            "seconds": {
+              "fast": 44765.3,
+              "default": 49305.6,
+              "slow": 157098.5
+            }
+          },
+          "0.65": {
+            "ops": {
+              "accept": 2130,
+              "adjust": 881,
+              "reclass": 181,
+              "reclass_adjust": 22,
+              "redraw": 347,
+              "delete_fp": 2254,
+              "ignored_pred": 0,
+              "missing": 5655
+            },
+            "seconds": {
+              "fast": 48335.3,
+              "default": 51589.5,
+              "slow": 171573.0
+            }
+          },
+          "0.7": {
+            "ops": {
+              "accept": 1797,
+              "adjust": 458,
+              "reclass": 197,
+              "reclass_adjust": 17,
+              "redraw": 207,
+              "delete_fp": 1623,
+              "ignored_pred": 0,
+              "missing": 6540
+            },
+            "seconds": {
+              "fast": 51761.0,
+              "default": 54024.7,
+              "slow": 185066.5
+            }
+          },
+          "0.75": {
+            "ops": {
+              "accept": 1475,
+              "adjust": 215,
+              "reclass": 216,
+              "reclass_adjust": 11,
+              "redraw": 148,
+              "delete_fp": 1135,
+              "ignored_pred": 0,
+              "missing": 7151
+            },
+            "seconds": {
+              "fast": 54386.9,
+              "default": 55981.0,
+              "slow": 195378.5
+            }
+          },
+          "0.8": {
+            "ops": {
+              "accept": 1122,
+              "adjust": 92,
+              "reclass": 204,
+              "reclass_adjust": 7,
+              "redraw": 107,
+              "delete_fp": 741,
+              "ignored_pred": 0,
+              "missing": 7684
+            },
+            "seconds": {
+              "fast": 56851.9,
+              "default": 57948.7,
+              "slow": 205058.5
+            }
+          },
+          "0.85": {
+            "ops": {
+              "accept": 759,
+              "adjust": 26,
+              "reclass": 177,
+              "reclass_adjust": 2,
+              "redraw": 73,
+              "delete_fp": 370,
+              "ignored_pred": 0,
+              "missing": 8179
+            },
+            "seconds": {
+              "fast": 59201.9,
+              "default": 59877.4,
+              "slow": 214322.0
+            }
+          },
+          "0.9": {
+            "ops": {
+              "accept": 406,
+              "adjust": 1,
+              "reclass": 93,
+              "reclass_adjust": 2,
+              "redraw": 31,
+              "delete_fp": 83,
+              "ignored_pred": 0,
+              "missing": 8683
+            },
+            "seconds": {
+              "fast": 61643.7,
+              "default": 61962.1,
+              "slow": 223959.0
+            }
+          }
+        },
+        "F1": {
+          "0.05": {
+            "ops": {
+              "accept": 3375,
+              "adjust": 3235,
+              "reclass": 68,
+              "reclass_adjust": 135,
+              "redraw": 1654,
+              "delete_fp": 14372,
+              "ignored_pred": 0,
+              "missing": 749
+            },
+            "seconds": {
+              "fast": 40061.299999999996,
+              "default": 50448.0,
+              "slow": 127652.5
+            }
+          },
+          "0.1": {
+            "ops": {
+              "accept": 3329,
+              "adjust": 3052,
+              "reclass": 70,
+              "reclass_adjust": 123,
+              "redraw": 1538,
+              "delete_fp": 8833,
+              "ignored_pred": 0,
+              "missing": 1104
+            },
+            "seconds": {
+              "fast": 36759.3,
+              "default": 45689.9,
+              "slow": 120904.0
+            }
+          },
+          "0.15": {
+            "ops": {
+              "accept": 3289,
+              "adjust": 2914,
+              "reclass": 67,
+              "reclass_adjust": 103,
+              "redraw": 1429,
+              "delete_fp": 6205,
+              "ignored_pred": 0,
+              "missing": 1414
+            },
+            "seconds": {
+              "fast": 35586.2,
+              "default": 43696.9,
+              "slow": 119260.5
+            }
+          },
+          "0.2": {
+            "ops": {
+              "accept": 3242,
+              "adjust": 2775,
+              "reclass": 70,
+              "reclass_adjust": 96,
+              "redraw": 1309,
+              "delete_fp": 4581,
+              "ignored_pred": 0,
+              "missing": 1724
+            },
+            "seconds": {
+              "fast": 35176.0,
+              "default": 42688.7,
+              "slow": 119442.5
+            }
+          },
+          "0.25": {
+            "ops": {
+              "accept": 3200,
+              "adjust": 2634,
+              "reclass": 65,
+              "reclass_adjust": 90,
+              "redraw": 1223,
+              "delete_fp": 3457,
+              "ignored_pred": 0,
+              "missing": 2004
+            },
+            "seconds": {
+              "fast": 35213.5,
+              "default": 42233.0,
+              "slow": 120781.5
+            }
+          },
+          "0.3": {
+            "ops": {
+              "accept": 3153,
+              "adjust": 2502,
+              "reclass": 66,
+              "reclass_adjust": 83,
+              "redraw": 1122,
+              "delete_fp": 2619,
+              "ignored_pred": 0,
+              "missing": 2290
+            },
+            "seconds": {
+              "fast": 35423.3,
+              "default": 42015.3,
+              "slow": 122489.0
+            }
+          },
+          "0.35": {
+            "ops": {
+              "accept": 3092,
+              "adjust": 2346,
+              "reclass": 70,
+              "reclass_adjust": 68,
+              "redraw": 981,
+              "delete_fp": 1984,
+              "ignored_pred": 0,
+              "missing": 2659
+            },
+            "seconds": {
+              "fast": 35979.0,
+              "default": 42117.2,
+              "slow": 125338.0
+            }
+          },
+          "0.4": {
+            "ops": {
+              "accept": 3043,
+              "adjust": 2188,
+              "reclass": 69,
+              "reclass_adjust": 58,
+              "redraw": 852,
+              "delete_fp": 1461,
+              "ignored_pred": 0,
+              "missing": 3006
+            },
+            "seconds": {
+              "fast": 36581.899999999994,
+              "default": 42302.8,
+              "slow": 128237.0
+            }
+          },
+          "0.45": {
+            "ops": {
+              "accept": 2982,
+              "adjust": 1973,
+              "reclass": 66,
+              "reclass_adjust": 43,
+              "redraw": 699,
+              "delete_fp": 1066,
+              "ignored_pred": 0,
+              "missing": 3453
+            },
+            "seconds": {
+              "fast": 37653.5,
+              "default": 42874.2,
+              "slow": 132791.0
+            }
+          },
+          "0.5": {
+            "ops": {
+              "accept": 2903,
+              "adjust": 1701,
+              "reclass": 66,
+              "reclass_adjust": 31,
+              "redraw": 562,
+              "delete_fp": 746,
+              "ignored_pred": 0,
+              "missing": 3953
+            },
+            "seconds": {
+              "fast": 39163.899999999994,
+              "default": 43813.8,
+              "slow": 138872.5
+            }
+          },
+          "0.55": {
+            "ops": {
+              "accept": 2793,
+              "adjust": 1422,
+              "reclass": 59,
+              "reclass_adjust": 21,
+              "redraw": 408,
+              "delete_fp": 512,
+              "ignored_pred": 0,
+              "missing": 4513
+            },
+            "seconds": {
+              "fast": 40982.0,
+              "default": 45046.3,
+              "slow": 146045.5
+            }
+          },
+          "0.6": {
+            "ops": {
+              "accept": 2647,
+              "adjust": 1133,
+              "reclass": 45,
+              "reclass_adjust": 14,
+              "redraw": 266,
+              "delete_fp": 332,
+              "ignored_pred": 0,
+              "missing": 5111
+            },
+            "seconds": {
+              "fast": 43146.9,
+              "default": 46604.7,
+              "slow": 154456.5
+            }
+          },
+          "0.65": {
+            "ops": {
+              "accept": 2456,
+              "adjust": 837,
+              "reclass": 37,
+              "reclass_adjust": 11,
+              "redraw": 163,
+              "delete_fp": 235,
+              "ignored_pred": 0,
+              "missing": 5712
+            },
+            "seconds": {
+              "fast": 45667.4,
+              "default": 48516.6,
+              "slow": 164056.5
+            }
+          },
+          "0.7": {
+            "ops": {
+              "accept": 2260,
+              "adjust": 551,
+              "reclass": 31,
+              "reclass_adjust": 6,
+              "redraw": 87,
+              "delete_fp": 151,
+              "ignored_pred": 0,
+              "missing": 6281
+            },
+            "seconds": {
+              "fast": 48195.9,
+              "default": 50453.5,
+              "slow": 173650.0
+            }
+          },
+          "0.75": {
+            "ops": {
+              "accept": 1997,
+              "adjust": 318,
+              "reclass": 25,
+              "reclass_adjust": 3,
+              "redraw": 39,
+              "delete_fp": 89,
+              "ignored_pred": 0,
+              "missing": 6834
+            },
+            "seconds": {
+              "fast": 50894.4,
+              "default": 52613.7,
+              "slow": 183839.5
+            }
+          },
+          "0.8": {
+            "ops": {
+              "accept": 1699,
+              "adjust": 147,
+              "reclass": 19,
+              "reclass_adjust": 2,
+              "redraw": 9,
+              "delete_fp": 52,
+              "ignored_pred": 0,
+              "missing": 7340
+            },
+            "seconds": {
+              "fast": 53520.3,
+              "default": 54785.9,
+              "slow": 193724.5
+            }
+          },
+          "0.85": {
+            "ops": {
+              "accept": 1280,
+              "adjust": 49,
+              "reclass": 13,
+              "reclass_adjust": 0,
+              "redraw": 2,
+              "delete_fp": 24,
+              "ignored_pred": 0,
+              "missing": 7872
+            },
+            "seconds": {
+              "fast": 56536.3,
+              "default": 57389.5,
+              "slow": 205061.0
+            }
+          },
+          "0.9": {
+            "ops": {
+              "accept": 735,
+              "adjust": 5,
+              "reclass": 5,
+              "reclass_adjust": 0,
+              "redraw": 1,
+              "delete_fp": 6,
+              "ignored_pred": 0,
+              "missing": 8470
+            },
+            "seconds": {
+              "fast": 60055.1,
+              "default": 60507.5,
+              "slow": 218279.5
+            }
+          }
+        },
+        "F2": {
+          "0.05": {
+            "ops": {
+              "accept": 3290,
+              "adjust": 2731,
+              "reclass": 75,
+              "reclass_adjust": 93,
+              "redraw": 1321,
+              "delete_fp": 5076,
+              "ignored_pred": 0,
+              "missing": 1706
+            },
+            "seconds": {
+              "fast": 35496.6,
+              "default": 43070.0,
+              "slow": 120124.5
+            }
+          },
+          "0.1": {
+            "ops": {
+              "accept": 3212,
+              "adjust": 2490,
+              "reclass": 79,
+              "reclass_adjust": 82,
+              "redraw": 1090,
+              "delete_fp": 2898,
+              "ignored_pred": 0,
+              "missing": 2263
+            },
+            "seconds": {
+              "fast": 35258.9,
+              "default": 41922.2,
+              "slow": 121600.5
+            }
+          },
+          "0.15": {
+            "ops": {
+              "accept": 3148,
+              "adjust": 2323,
+              "reclass": 80,
+              "reclass_adjust": 71,
+              "redraw": 932,
+              "delete_fp": 1907,
+              "ignored_pred": 0,
+              "missing": 2662
+            },
+            "seconds": {
+              "fast": 35591.7,
+              "default": 41714.8,
+              "slow": 123980.0
+            }
+          },
+          "0.2": {
+            "ops": {
+              "accept": 3089,
+              "adjust": 2136,
+              "reclass": 74,
+              "reclass_adjust": 64,
+              "redraw": 788,
+              "delete_fp": 1382,
+              "ignored_pred": 0,
+              "missing": 3065
+            },
+            "seconds": {
+              "fast": 36403.0,
+              "default": 42059.4,
+              "slow": 127672.5
+            }
+          },
+          "0.25": {
+            "ops": {
+              "accept": 3048,
+              "adjust": 2005,
+              "reclass": 74,
+              "reclass_adjust": 52,
+              "redraw": 674,
+              "delete_fp": 1037,
+              "ignored_pred": 0,
+              "missing": 3363
+            },
+            "seconds": {
+              "fast": 36978.8,
+              "default": 42298.3,
+              "slow": 130286.5
+            }
+          },
+          "0.3": {
+            "ops": {
+              "accept": 2988,
+              "adjust": 1856,
+              "reclass": 74,
+              "reclass_adjust": 47,
+              "redraw": 574,
+              "delete_fp": 769,
+              "ignored_pred": 0,
+              "missing": 3677
+            },
+            "seconds": {
+              "fast": 37806.9,
+              "default": 42783.3,
+              "slow": 133734.5
+            }
+          },
+          "0.35": {
+            "ops": {
+              "accept": 2925,
+              "adjust": 1696,
+              "reclass": 72,
+              "reclass_adjust": 35,
+              "redraw": 476,
+              "delete_fp": 568,
+              "ignored_pred": 0,
+              "missing": 4012
+            },
+            "seconds": {
+              "fast": 38798.7,
+              "default": 43412.5,
+              "slow": 137745.0
+            }
+          },
+          "0.4": {
+            "ops": {
+              "accept": 2855,
+              "adjust": 1538,
+              "reclass": 69,
+              "reclass_adjust": 31,
+              "redraw": 409,
+              "delete_fp": 416,
+              "ignored_pred": 0,
+              "missing": 4314
+            },
+            "seconds": {
+              "fast": 39864.0,
+              "default": 44145.5,
+              "slow": 141934.5
+            }
+          },
+          "0.45": {
+            "ops": {
+              "accept": 2789,
+              "adjust": 1386,
+              "reclass": 69,
+              "reclass_adjust": 27,
+              "redraw": 321,
+              "delete_fp": 308,
+              "ignored_pred": 0,
+              "missing": 4624
+            },
+            "seconds": {
+              "fast": 40877.2,
+              "default": 44843.9,
+              "slow": 145901.5
+            }
+          },
+          "0.5": {
+            "ops": {
+              "accept": 2712,
+              "adjust": 1200,
+              "reclass": 66,
+              "reclass_adjust": 19,
+              "redraw": 255,
+              "delete_fp": 234,
+              "ignored_pred": 0,
+              "missing": 4964
+            },
+            "seconds": {
+              "fast": 42201.7,
+              "default": 45797.7,
+              "slow": 150986.5
+            }
+          },
+          "0.55": {
+            "ops": {
+              "accept": 2611,
+              "adjust": 1036,
+              "reclass": 58,
+              "reclass_adjust": 17,
+              "redraw": 199,
+              "delete_fp": 165,
+              "ignored_pred": 0,
+              "missing": 5295
+            },
+            "seconds": {
+              "fast": 43578.7,
+              "default": 46835.1,
+              "slow": 156254.0
+            }
+          },
+          "0.6": {
+            "ops": {
+              "accept": 2487,
+              "adjust": 860,
+              "reclass": 54,
+              "reclass_adjust": 13,
+              "redraw": 134,
+              "delete_fp": 130,
+              "ignored_pred": 0,
+              "missing": 5668
+            },
+            "seconds": {
+              "fast": 45158.7,
+              "default": 48046.7,
+              "slow": 162252.0
+            }
+          },
+          "0.65": {
+            "ops": {
+              "accept": 2367,
+              "adjust": 668,
+              "reclass": 46,
+              "reclass_adjust": 6,
+              "redraw": 83,
+              "delete_fp": 88,
+              "ignored_pred": 0,
+              "missing": 6046
+            },
+            "seconds": {
+              "fast": 46832.8,
+              "default": 49324.2,
+              "slow": 168606.5
+            }
+          },
+          "0.7": {
+            "ops": {
+              "accept": 2184,
+              "adjust": 482,
+              "reclass": 40,
+              "reclass_adjust": 3,
+              "redraw": 49,
+              "delete_fp": 54,
+              "ignored_pred": 0,
+              "missing": 6458
+            },
+            "seconds": {
+              "fast": 48849.9,
+              "default": 50929.9,
+              "slow": 176210.5
+            }
+          },
+          "0.75": {
+            "ops": {
+              "accept": 1968,
+              "adjust": 298,
+              "reclass": 33,
+              "reclass_adjust": 2,
+              "redraw": 23,
+              "delete_fp": 38,
+              "ignored_pred": 0,
+              "missing": 6892
+            },
+            "seconds": {
+              "fast": 51074.3,
+              "default": 52734.8,
+              "slow": 184563.5
+            }
+          },
+          "0.8": {
+            "ops": {
+              "accept": 1675,
+              "adjust": 147,
+              "reclass": 18,
+              "reclass_adjust": 0,
+              "redraw": 10,
+              "delete_fp": 22,
+              "ignored_pred": 0,
+              "missing": 7366
+            },
+            "seconds": {
+              "fast": 53653.6,
+              "default": 54894.5,
+              "slow": 194260.0
+            }
+          },
+          "0.85": {
+            "ops": {
+              "accept": 1283,
+              "adjust": 57,
+              "reclass": 9,
+              "reclass_adjust": 0,
+              "redraw": 2,
+              "delete_fp": 11,
+              "ignored_pred": 0,
+              "missing": 7865
+            },
+            "seconds": {
+              "fast": 56489.9,
+              "default": 57352.3,
+              "slow": 204909.5
+            }
+          },
+          "0.9": {
+            "ops": {
+              "accept": 759,
+              "adjust": 11,
+              "reclass": 4,
+              "reclass_adjust": 0,
+              "redraw": 0,
+              "delete_fp": 2,
+              "ignored_pred": 0,
+              "missing": 8442
+            },
+            "seconds": {
+              "fast": 59882.6,
+              "default": 60356.9,
+              "slow": 217641.0
+            }
+          }
+        },
+        "F3": {
+          "0.05": {
+            "ops": {
+              "accept": 2959,
+              "adjust": 1507,
+              "reclass": 76,
+              "reclass_adjust": 61,
+              "redraw": 560,
+              "delete_fp": 1238,
+              "ignored_pred": 0,
+              "missing": 4053
+            },
+            "seconds": {
+              "fast": 40029.9,
+              "default": 44585.4,
+              "slow": 141491.5
+            }
+          },
+          "0.1": {
+            "ops": {
+              "accept": 2862,
+              "adjust": 1245,
+              "reclass": 71,
+              "reclass_adjust": 47,
+              "redraw": 372,
+              "delete_fp": 703,
+              "ignored_pred": 0,
+              "missing": 4619
+            },
+            "seconds": {
+              "fast": 41420.0,
+              "default": 45349.2,
+              "slow": 147404.5
+            }
+          },
+          "0.15": {
+            "ops": {
+              "accept": 2796,
+              "adjust": 1094,
+              "reclass": 68,
+              "reclass_adjust": 33,
+              "redraw": 289,
+              "delete_fp": 471,
+              "ignored_pred": 0,
+              "missing": 4936
+            },
+            "seconds": {
+              "fast": 42384.5,
+              "default": 45955.1,
+              "slow": 151337.5
+            }
+          },
+          "0.2": {
+            "ops": {
+              "accept": 2719,
+              "adjust": 994,
+              "reclass": 65,
+              "reclass_adjust": 31,
+              "redraw": 227,
+              "delete_fp": 345,
+              "ignored_pred": 0,
+              "missing": 5180
+            },
+            "seconds": {
+              "fast": 43219.6,
+              "default": 46550.9,
+              "slow": 154642.5
+            }
+          },
+          "0.25": {
+            "ops": {
+              "accept": 2659,
+              "adjust": 911,
+              "reclass": 68,
+              "reclass_adjust": 27,
+              "redraw": 186,
+              "delete_fp": 260,
+              "ignored_pred": 0,
+              "missing": 5365
+            },
+            "seconds": {
+              "fast": 43891.3,
+              "default": 47030.4,
+              "slow": 157270.5
+            }
+          },
+          "0.3": {
+            "ops": {
+              "accept": 2609,
+              "adjust": 822,
+              "reclass": 65,
+              "reclass_adjust": 20,
+              "redraw": 159,
+              "delete_fp": 196,
+              "ignored_pred": 0,
+              "missing": 5541
+            },
+            "seconds": {
+              "fast": 44604.5,
+              "default": 47546.4,
+              "slow": 160036.0
+            }
+          },
+          "0.35": {
+            "ops": {
+              "accept": 2553,
+              "adjust": 743,
+              "reclass": 60,
+              "reclass_adjust": 16,
+              "redraw": 123,
+              "delete_fp": 149,
+              "ignored_pred": 0,
+              "missing": 5721
+            },
+            "seconds": {
+              "fast": 45310.6,
+              "default": 48073.3,
+              "slow": 162766.0
+            }
+          },
+          "0.4": {
+            "ops": {
+              "accept": 2503,
+              "adjust": 662,
+              "reclass": 57,
+              "reclass_adjust": 14,
+              "redraw": 97,
+              "delete_fp": 115,
+              "ignored_pred": 0,
+              "missing": 5883
+            },
+            "seconds": {
+              "fast": 45991.1,
+              "default": 48584.8,
+              "slow": 165368.0
+            }
+          },
+          "0.45": {
+            "ops": {
+              "accept": 2445,
+              "adjust": 600,
+              "reclass": 54,
+              "reclass_adjust": 13,
+              "redraw": 74,
+              "delete_fp": 95,
+              "ignored_pred": 0,
+              "missing": 6030
+            },
+            "seconds": {
+              "fast": 46634.7,
+              "default": 49088.5,
+              "slow": 167817.0
+            }
+          },
+          "0.5": {
+            "ops": {
+              "accept": 2357,
+              "adjust": 530,
+              "reclass": 51,
+              "reclass_adjust": 11,
+              "redraw": 62,
+              "delete_fp": 71,
+              "ignored_pred": 0,
+              "missing": 6205
+            },
+            "seconds": {
+              "fast": 47507.4,
+              "default": 49790.7,
+              "slow": 171118.5
+            }
+          },
+          "0.55": {
+            "ops": {
+              "accept": 2296,
+              "adjust": 450,
+              "reclass": 49,
+              "reclass_adjust": 9,
+              "redraw": 48,
+              "delete_fp": 50,
+              "ignored_pred": 0,
+              "missing": 6364
+            },
+            "seconds": {
+              "fast": 48263.4,
+              "default": 50378.1,
+              "slow": 173977.0
+            }
+          },
+          "0.6": {
+            "ops": {
+              "accept": 2218,
+              "adjust": 376,
+              "reclass": 41,
+              "reclass_adjust": 4,
+              "redraw": 34,
+              "delete_fp": 30,
+              "ignored_pred": 0,
+              "missing": 6543
+            },
+            "seconds": {
+              "fast": 49135.7,
+              "default": 51071.8,
+              "slow": 177290.5
+            }
+          },
+          "0.65": {
+            "ops": {
+              "accept": 2112,
+              "adjust": 298,
+              "reclass": 33,
+              "reclass_adjust": 2,
+              "redraw": 24,
+              "delete_fp": 23,
+              "ignored_pred": 0,
+              "missing": 6747
+            },
+            "seconds": {
+              "fast": 50199.1,
+              "default": 51943.2,
+              "slow": 181295.5
+            }
+          },
+          "0.7": {
+            "ops": {
+              "accept": 1998,
+              "adjust": 227,
+              "reclass": 26,
+              "reclass_adjust": 1,
+              "redraw": 15,
+              "delete_fp": 17,
+              "ignored_pred": 0,
+              "missing": 6949
+            },
+            "seconds": {
+              "fast": 51268.1,
+              "default": 52828.8,
+              "slow": 185317.0
+            }
+          },
+          "0.75": {
+            "ops": {
+              "accept": 1833,
+              "adjust": 162,
+              "reclass": 21,
+              "reclass_adjust": 0,
+              "redraw": 10,
+              "delete_fp": 9,
+              "ignored_pred": 0,
+              "missing": 7190
+            },
+            "seconds": {
+              "fast": 52603.7,
+              "default": 53960.8,
+              "slow": 190334.0
+            }
+          },
+          "0.8": {
+            "ops": {
+              "accept": 1626,
+              "adjust": 96,
+              "reclass": 13,
+              "reclass_adjust": 0,
+              "redraw": 4,
+              "delete_fp": 5,
+              "ignored_pred": 0,
+              "missing": 7477
+            },
+            "seconds": {
+              "fast": 54211.7,
+              "default": 55339.6,
+              "slow": 196372.5
+            }
+          },
+          "0.85": {
+            "ops": {
+              "accept": 1309,
+              "adjust": 36,
+              "reclass": 10,
+              "reclass_adjust": 0,
+              "redraw": 1,
+              "delete_fp": 4,
+              "ignored_pred": 0,
+              "missing": 7860
+            },
+            "seconds": {
+              "fast": 56427.0,
+              "default": 57272.4,
+              "slow": 204674.5
+            }
+          },
+          "0.9": {
+            "ops": {
+              "accept": 825,
+              "adjust": 12,
+              "reclass": 2,
+              "reclass_adjust": 0,
+              "redraw": 1,
+              "delete_fp": 0,
+              "ignored_pred": 0,
+              "missing": 8376
+            },
+            "seconds": {
+              "fast": 59491.8,
+              "default": 60006.0,
+              "slow": 216180.5
+            }
+          }
+        },
+        "B0": {
+          "0.05": {
+            "ops": {
+              "accept": 1925,
+              "adjust": 1700,
+              "reclass": 135,
+              "reclass_adjust": 122,
+              "redraw": 1397,
+              "delete_fp": 3146,
+              "ignored_pred": 0,
+              "missing": 3937
+            },
+            "seconds": {
+              "fast": 46926.899999999994,
+              "default": 51852.0,
+              "slow": 164403.0
+            }
+          },
+          "0.1": {
+            "ops": {
+              "accept": 1824,
+              "adjust": 1249,
+              "reclass": 106,
+              "reclass_adjust": 81,
+              "redraw": 843,
+              "delete_fp": 1216,
+              "ignored_pred": 0,
+              "missing": 5113
+            },
+            "seconds": {
+              "fast": 48103.7,
+              "default": 51698.4,
+              "slow": 171339.0
+            }
+          },
+          "0.15": {
+            "ops": {
+              "accept": 1739,
+              "adjust": 987,
+              "reclass": 92,
+              "reclass_adjust": 67,
+              "redraw": 538,
+              "delete_fp": 639,
+              "ignored_pred": 0,
+              "missing": 5793
+            },
+            "seconds": {
+              "fast": 49344.1,
+              "default": 52283.4,
+              "slow": 176866.5
+            }
+          },
+          "0.2": {
+            "ops": {
+              "accept": 1663,
+              "adjust": 778,
+              "reclass": 84,
+              "reclass_adjust": 50,
+              "redraw": 350,
+              "delete_fp": 391,
+              "ignored_pred": 0,
+              "missing": 6291
+            },
+            "seconds": {
+              "fast": 50599.8,
+              "default": 53054.8,
+              "slow": 182014.5
+            }
+          },
+          "0.25": {
+            "ops": {
+              "accept": 1604,
+              "adjust": 626,
+              "reclass": 78,
+              "reclass_adjust": 40,
+              "redraw": 232,
+              "delete_fp": 253,
+              "ignored_pred": 0,
+              "missing": 6636
+            },
+            "seconds": {
+              "fast": 51577.0,
+              "default": 53694.4,
+              "slow": 185932.0
+            }
+          },
+          "0.3": {
+            "ops": {
+              "accept": 1533,
+              "adjust": 513,
+              "reclass": 75,
+              "reclass_adjust": 34,
+              "redraw": 152,
+              "delete_fp": 172,
+              "ignored_pred": 0,
+              "missing": 6909
+            },
+            "seconds": {
+              "fast": 52476.7,
+              "default": 54336.3,
+              "slow": 189458.5
+            }
+          },
+          "0.35": {
+            "ops": {
+              "accept": 1459,
+              "adjust": 403,
+              "reclass": 70,
+              "reclass_adjust": 22,
+              "redraw": 89,
+              "delete_fp": 123,
+              "ignored_pred": 0,
+              "missing": 7173
+            },
+            "seconds": {
+              "fast": 53450.6,
+              "default": 55051.9,
+              "slow": 193233.0
+            }
+          },
+          "0.4": {
+            "ops": {
+              "accept": 1379,
+              "adjust": 318,
+              "reclass": 66,
+              "reclass_adjust": 17,
+              "redraw": 54,
+              "delete_fp": 78,
+              "ignored_pred": 0,
+              "missing": 7382
+            },
+            "seconds": {
+              "fast": 54331.1,
+              "default": 55728.9,
+              "slow": 196613.0
+            }
+          },
+          "0.45": {
+            "ops": {
+              "accept": 1285,
+              "adjust": 248,
+              "reclass": 67,
+              "reclass_adjust": 13,
+              "redraw": 34,
+              "delete_fp": 52,
+              "ignored_pred": 0,
+              "missing": 7569
+            },
+            "seconds": {
+              "fast": 55216.8,
+              "default": 56436.5,
+              "slow": 199970.5
+            }
+          },
+          "0.5": {
+            "ops": {
+              "accept": 1176,
+              "adjust": 187,
+              "reclass": 63,
+              "reclass_adjust": 8,
+              "redraw": 23,
+              "delete_fp": 33,
+              "ignored_pred": 0,
+              "missing": 7759
+            },
+            "seconds": {
+              "fast": 56191.3,
+              "default": 57236.1,
+              "slow": 203659.0
+            }
+          },
+          "0.55": {
+            "ops": {
+              "accept": 1077,
+              "adjust": 130,
+              "reclass": 51,
+              "reclass_adjust": 5,
+              "redraw": 13,
+              "delete_fp": 23,
+              "ignored_pred": 0,
+              "missing": 7940
+            },
+            "seconds": {
+              "fast": 57130.8,
+              "default": 58014.7,
+              "slow": 207217.5
+            }
+          },
+          "0.6": {
+            "ops": {
+              "accept": 937,
+              "adjust": 86,
+              "reclass": 37,
+              "reclass_adjust": 3,
+              "redraw": 5,
+              "delete_fp": 14,
+              "ignored_pred": 0,
+              "missing": 8148
+            },
+            "seconds": {
+              "fast": 58261.2,
+              "default": 58980.7,
+              "slow": 211493.5
+            }
+          },
+          "0.65": {
+            "ops": {
+              "accept": 802,
+              "adjust": 51,
+              "reclass": 27,
+              "reclass_adjust": 1,
+              "redraw": 3,
+              "delete_fp": 9,
+              "ignored_pred": 0,
+              "missing": 8332
+            },
+            "seconds": {
+              "fast": 59302.6,
+              "default": 59878.2,
+              "slow": 215420.5
+            }
+          },
+          "0.7": {
+            "ops": {
+              "accept": 677,
+              "adjust": 28,
+              "reclass": 16,
+              "reclass_adjust": 0,
+              "redraw": 1,
+              "delete_fp": 6,
+              "ignored_pred": 0,
+              "missing": 8494
+            },
+            "seconds": {
+              "fast": 60227.6,
+              "default": 60685.2,
+              "slow": 218911.5
+            }
+          },
+          "0.75": {
+            "ops": {
+              "accept": 517,
+              "adjust": 17,
+              "reclass": 8,
+              "reclass_adjust": 0,
+              "redraw": 0,
+              "delete_fp": 3,
+              "ignored_pred": 0,
+              "missing": 8674
+            },
+            "seconds": {
+              "fast": 61283.4,
+              "default": 61623.7,
+              "slow": 222887.0
+            }
+          },
+          "0.8": {
+            "ops": {
+              "accept": 349,
+              "adjust": 9,
+              "reclass": 5,
+              "reclass_adjust": 0,
+              "redraw": 0,
+              "delete_fp": 0,
+              "ignored_pred": 0,
+              "missing": 8853
+            },
+            "seconds": {
+              "fast": 62345.5,
+              "default": 62570.9,
+              "slow": 226876.5
+            }
+          },
+          "0.85": {
+            "ops": {
+              "accept": 189,
+              "adjust": 3,
+              "reclass": 1,
+              "reclass_adjust": 0,
+              "redraw": 0,
+              "delete_fp": 0,
+              "ignored_pred": 0,
+              "missing": 9023
+            },
+            "seconds": {
+              "fast": 63357.5,
+              "default": 63475.9,
+              "slow": 230677.5
+            }
+          },
+          "0.9": {
+            "ops": {
+              "accept": 51,
+              "adjust": 1,
+              "reclass": 1,
+              "reclass_adjust": 0,
+              "redraw": 0,
+              "delete_fp": 0,
+              "ignored_pred": 0,
+              "missing": 9163
+            },
+            "seconds": {
+              "fast": 64195.5,
+              "default": 64228.1,
+              "slow": 233819.5
+            }
+          }
+        }
+      }
+    }
+  },
+  "tau_choice_from_A500": {
+    "F0": {
+      "fast": "0.5",
+      "default": "0.5",
+      "slow": "0.45"
+    },
+    "F1": {
+      "fast": "0.2",
+      "default": "0.3",
+      "slow": "0.15"
+    },
+    "F2": {
+      "fast": "0.1",
+      "default": "0.15",
+      "slow": "0.05"
+    },
+    "F3": {
+      "fast": "0.05",
+      "default": "0.05",
+      "slow": "0.05"
+    },
+    "B0": {
+      "fast": "0.05",
+      "default": "0.1",
+      "slow": "0.05"
+    }
+  }
+}

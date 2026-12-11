@@ -1,0 +1,14 @@
+{
+  "model_id": "B0",
+  "file": "weights/B0_yolo26n.pt",
+  "original_name": "yolo26n.pt",
+  "model": "Ultralytics YOLO26n (nano), pretrained on COCO-80 by Ultralytics; NOT fine-tuned on BDD100K",
+  "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+  "same_file_as_F_init": true,
+  "evidence": "final_checks.json 'same start' and 'B0 untouched' = PASS (Kaggle); local copy re-hashed",
+  "library_versions_used_to_train_F0_F3_from_B0": {
+    "torch": "2.11.0+cu130",
+    "ultralytics": "8.4.223"
+  },
+  "local_eval_library_versions": "8.4.224"
+}

@@ -1,0 +1,131 @@
+{
+  "f_series_classes": [
+    {
+      "class_id": 0,
+      "name": "pedestrian",
+      "coco_category_id": 1
+    },
+    {
+      "class_id": 1,
+      "name": "rider",
+      "coco_category_id": 2
+    },
+    {
+      "class_id": 2,
+      "name": "car",
+      "coco_category_id": 3
+    },
+    {
+      "class_id": 3,
+      "name": "truck",
+      "coco_category_id": 4
+    },
+    {
+      "class_id": 4,
+      "name": "bus",
+      "coco_category_id": 5
+    },
+    {
+      "class_id": 5,
+      "name": "train",
+      "coco_category_id": 6
+    },
+    {
+      "class_id": 6,
+      "name": "motorcycle",
+      "coco_category_id": 7
+    },
+    {
+      "class_id": 7,
+      "name": "bicycle",
+      "coco_category_id": 8
+    },
+    {
+      "class_id": 8,
+      "name": "traffic light",
+      "coco_category_id": 9
+    },
+    {
+      "class_id": 9,
+      "name": "traffic sign",
+      "coco_category_id": 10
+    }
+  ],
+  "b0_coco_to_f_series": [
+    {
+      "coco_class_index": 0,
+      "coco_name": "person",
+      "class_id": 0,
+      "name": "pedestrian"
+    },
+    {
+      "coco_class_index": 1,
+      "coco_name": "bicycle",
+      "class_id": 7,
+      "name": "bicycle"
+    },
+    {
+      "coco_class_index": 2,
+      "coco_name": "car",
+      "class_id": 2,
+      "name": "car"
+    },
+    {
+      "coco_class_index": 3,
+      "coco_name": "motorcycle",
+      "class_id": 6,
+      "name": "motorcycle"
+    },
+    {
+      "coco_class_index": 5,
+      "coco_name": "bus",
+      "class_id": 4,
+      "name": "bus"
+    },
+    {
+      "coco_class_index": 6,
+      "coco_name": "train",
+      "class_id": 5,
+      "name": "train"
+    },
+    {
+      "coco_class_index": 7,
+      "coco_name": "truck",
+      "class_id": 3,
+      "name": "truck"
+    },
+    {
+      "coco_class_index": 9,
+      "coco_name": "traffic light",
+      "class_id": 8,
+      "name": "traffic light"
+    },
+    {
+      "coco_class_index": 11,
+      "coco_name": "stop sign",
+      "class_id": 9,
+      "name": "traffic sign"
+    }
+  ],
+  "b0_unmapped_f_series_classes": [
+    "rider"
+  ],
+  "b0_limitations": [
+    "COCO has no rider: B0 can never predict rider (people on bikes come out as pedestrian).",
+    "COCO 'stop sign' -> traffic sign covers only stop signs, not all BDD traffic signs.",
+    "Every other COCO class (e.g. dog, backpack) is dropped."
+  ],
+  "bdd_gt_name_mapping": {
+    "person": "pedestrian",
+    "bike": "bicycle",
+    "motor": "motorcycle",
+    "van": "car",
+    "caravan": "car"
+  },
+  "bdd_gt_ignore_regions": [
+    "other person",
+    "other vehicle",
+    "trailer",
+    "attributes crowd/ignored"
+  ]
+}

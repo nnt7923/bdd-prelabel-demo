@@ -1,0 +1,3125 @@
+{
+  "model_id": "F3",
+  "sha256": "16548a0c5e895b43dae1cea1e60b826ec35a4906becbfa0a35fd83408e87423b",
+  "weights": "I:\\downloads\\vinuni AA\\A-003\\prelabel-YOLO\\artifacts\\f-series\\deploy_pack_t1\\weights\\F3_last.pt",
+  "settings": {
+    "conf": 0.05,
+    "imgsz": 640,
+    "max_det": 300,
+    "device": "0"
+  },
+  "environment": {
+    "python": "3.12.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.11.0+cu128",
+    "ultralytics": "8.4.224",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+  },
+  "timing": {
+    "load_s": 2.961,
+    "warmup_s": 2.759,
+    "images": 12,
+    "errors": 0,
+    "inference_ms_median": 28.68,
+    "note": "load and warm-up excluded from inference; wall = predict() call per image"
+  },
+  "results": [
+    {
+      "image": "0c91b387-b565d397.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.92658,
+          "bbox_xyxy": [
+            599.51,
+            305.73,
+            711.36,
+            382.34
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.91784,
+          "bbox_xyxy": [
+            698.71,
+            295.19,
+            895.95,
+            443.68
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.9022,
+          "bbox_xyxy": [
+            829.81,
+            297.63,
+            1278.67,
+            547.68
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.8887,
+          "bbox_xyxy": [
+            127.89,
+            303.55,
+            239.35,
+            366.99
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.8875,
+          "bbox_xyxy": [
+            281.25,
+            304.1,
+            339.64,
+            342.87
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.75029,
+          "bbox_xyxy": [
+            575.92,
+            300.27,
+            629.69,
+            363.01
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.47456,
+          "bbox_xyxy": [
+            538.11,
+            307.46,
+            581.36,
+            341.04
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.15701,
+          "bbox_xyxy": [
+            664.11,
+            211.49,
+            686.75,
+            224.21
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.096,
+          "bbox_xyxy": [
+            540.45,
+            285.87,
+            558.21,
+            303.16
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.06439,
+          "bbox_xyxy": [
+            642.37,
+            238.47,
+            673.85,
+            255.12
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 72.03,
+        "preprocess": 1.76,
+        "inference": 18.9,
+        "postprocess": 2.85
+      }
+    },
+    {
+      "image": "1626d211-55f04691.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.90186,
+          "bbox_xyxy": [
+            0.76,
+            358.17,
+            269.61,
+            466.43
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.88049,
+          "bbox_xyxy": [
+            622.33,
+            360.39,
+            682.34,
+            413.88
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.81596,
+          "bbox_xyxy": [
+            288.73,
+            344.45,
+            541.35,
+            448.84
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.60612,
+          "bbox_xyxy": [
+            955.71,
+            110.17,
+            980.86,
+            165.49
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.54619,
+          "bbox_xyxy": [
+            1208.01,
+            345.46,
+            1233.76,
+            419.89
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.47225,
+          "bbox_xyxy": [
+            757.73,
+            369.89,
+            809.81,
+            410.18
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.46328,
+          "bbox_xyxy": [
+            915.2,
+            118.87,
+            938.23,
+            178.68
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.19453,
+          "bbox_xyxy": [
+            89.88,
+            249.82,
+            113.01,
+            295.92
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.17588,
+          "bbox_xyxy": [
+            1221.28,
+            388.86,
+            1279.86,
+            490.19
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.1697,
+          "bbox_xyxy": [
+            843.8,
+            361.5,
+            863.55,
+            413.98
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.15428,
+          "bbox_xyxy": [
+            186.74,
+            344.52,
+            288.34,
+            423.32
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.14341,
+          "bbox_xyxy": [
+            1230.09,
+            349.16,
+            1256.76,
+            421.22
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.13224,
+          "bbox_xyxy": [
+            1082.65,
+            253.4,
+            1122.2,
+            270.46
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.07251,
+          "bbox_xyxy": [
+            917.97,
+            115.94,
+            957.31,
+            181.57
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.06252,
+          "bbox_xyxy": [
+            599.61,
+            364.68,
+            630.11,
+            411.47
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.05732,
+          "bbox_xyxy": [
+            864.48,
+            361.9,
+            883.73,
+            414.61
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.05653,
+          "bbox_xyxy": [
+            256.64,
+            353.24,
+            289.01,
+            423.38
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.05468,
+          "bbox_xyxy": [
+            726.62,
+            369.56,
+            785.92,
+            410.02
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 27.39,
+        "preprocess": 1.5,
+        "inference": 18.23,
+        "postprocess": 2.81
+      }
+    },
+    {
+      "image": "1c752ea4-99dfacb8.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.9527,
+          "bbox_xyxy": [
+            519.13,
+            307.69,
+            641.4,
+            394.77
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.92264,
+          "bbox_xyxy": [
+            407.75,
+            295.52,
+            484.55,
+            354.28
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.86546,
+          "bbox_xyxy": [
+            728.68,
+            307.62,
+            772.49,
+            349.75
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.81974,
+          "bbox_xyxy": [
+            842.85,
+            325.3,
+            932.31,
+            386.87
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.74905,
+          "bbox_xyxy": [
+            670.96,
+            311.9,
+            717.88,
+            347.53
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.74745,
+          "bbox_xyxy": [
+            1116.21,
+            192.32,
+            1187.18,
+            218.26
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.74251,
+          "bbox_xyxy": [
+            97.5,
+            125.04,
+            199.54,
+            152.73
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.73644,
+          "bbox_xyxy": [
+            1157.94,
+            340.61,
+            1191.05,
+            415.12
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.71409,
+          "bbox_xyxy": [
+            308.04,
+            109.5,
+            327.57,
+            154.82
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.6887,
+          "bbox_xyxy": [
+            88.56,
+            276.91,
+            125.26,
+            368.64
+          ]
+        },
+        {
+          "class_id": 4,
+          "class_name": "bus",
+          "coco_category_id": 5,
+          "confidence": 0.68446,
+          "bbox_xyxy": [
+            229.91,
+            241.13,
+            353.28,
+            340.22
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.67238,
+          "bbox_xyxy": [
+            1119.41,
+            342.25,
+            1147.36,
+            403.38
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.66422,
+          "bbox_xyxy": [
+            118.39,
+            280.72,
+            226.85,
+            349.56
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.53651,
+          "bbox_xyxy": [
+            17.8,
+            204.22,
+            70.09,
+            225.02
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.52557,
+          "bbox_xyxy": [
+            1077.22,
+            327.0,
+            1104.2,
+            397.68
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.494,
+          "bbox_xyxy": [
+            974.7,
+            166.04,
+            992.67,
+            200.58
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.42198,
+          "bbox_xyxy": [
+            1221.16,
+            242.86,
+            1250.05,
+            279.16
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.35596,
+          "bbox_xyxy": [
+            1016.02,
+            331.27,
+            1040.23,
+            384.17
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "truck",
+          "coco_category_id": 4,
+          "confidence": 0.35389,
+          "bbox_xyxy": [
+            230.17,
+            240.67,
+            352.57,
+            340.71
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.32449,
+          "bbox_xyxy": [
+            386.53,
+            299.81,
+            419.38,
+            321.48
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.31689,
+          "bbox_xyxy": [
+            268.36,
+            106.77,
+            300.05,
+            153.2
+          ]
+        },
+        {
+          "class_id": 4,
+          "class_name": "bus",
+          "coco_category_id": 5,
+          "confidence": 0.31535,
+          "bbox_xyxy": [
+            842.66,
+            298.91,
+            907.77,
+            349.74
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.31372,
+          "bbox_xyxy": [
+            236.01,
+            106.64,
+            268.76,
+            144.13
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.30327,
+          "bbox_xyxy": [
+            1040.6,
+            331.13,
+            1064.85,
+            389.28
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.27226,
+          "bbox_xyxy": [
+            957.31,
+            164.88,
+            973.08,
+            200.81
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.25435,
+          "bbox_xyxy": [
+            789.75,
+            315.57,
+            808.7,
+            329.48
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.24907,
+          "bbox_xyxy": [
+            822.92,
+            314.92,
+            851.73,
+            346.39
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.23509,
+          "bbox_xyxy": [
+            1005.61,
+            327.11,
+            1025.43,
+            383.04
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.185,
+          "bbox_xyxy": [
+            1063.65,
+            330.19,
+            1082.96,
+            394.81
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.18284,
+          "bbox_xyxy": [
+            62.04,
+            288.28,
+            100.72,
+            331.17
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.17638,
+          "bbox_xyxy": [
+            0.06,
+            232.2,
+            14.55,
+            252.32
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.15538,
+          "bbox_xyxy": [
+            1154.37,
+            343.96,
+            1173.95,
+            409.19
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.14205,
+          "bbox_xyxy": [
+            86.73,
+            277.31,
+            146.18,
+            324.88
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.14042,
+          "bbox_xyxy": [
+            21.58,
+            273.48,
+            65.58,
+            369.72
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.12905,
+          "bbox_xyxy": [
+            563.09,
+            237.02,
+            577.13,
+            254.54
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.11406,
+          "bbox_xyxy": [
+            15.18,
+            189.94,
+            45.18,
+            204.87
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.11177,
+          "bbox_xyxy": [
+            555.66,
+            248.6,
+            574.37,
+            273.08
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.11005,
+          "bbox_xyxy": [
+            304.72,
+            108.51,
+            318.28,
+            153.58
+          ]
+        },
+        {
+          "class_id": 4,
+          "class_name": "bus",
+          "coco_category_id": 5,
+          "confidence": 0.10257,
+          "bbox_xyxy": [
+            670.47,
+            291.15,
+            730.42,
+            346.8
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.09589,
+          "bbox_xyxy": [
+            35.49,
+            115.14,
+            56.68,
+            156.38
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.09205,
+          "bbox_xyxy": [
+            1201.65,
+            284.16,
+            1226.74,
+            307.21
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.08842,
+          "bbox_xyxy": [
+            947.56,
+            166.88,
+            970.03,
+            201.37
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.0847,
+          "bbox_xyxy": [
+            836.52,
+            319.04,
+            869.81,
+            346.51
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.08367,
+          "bbox_xyxy": [
+            1067.12,
+            329.28,
+            1094.75,
+            397.14
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.08165,
+          "bbox_xyxy": [
+            941.64,
+            167.24,
+            960.24,
+            199.62
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.08027,
+          "bbox_xyxy": [
+            838.37,
+            311.34,
+            910.54,
+            347.28
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.07949,
+          "bbox_xyxy": [
+            969.78,
+            166.01,
+            985.89,
+            200.08
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.07639,
+          "bbox_xyxy": [
+            1026.03,
+            260.57,
+            1059.48,
+            280.43
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.06866,
+          "bbox_xyxy": [
+            284.94,
+            109.29,
+            310.18,
+            153.71
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.06807,
+          "bbox_xyxy": [
+            21.89,
+            227.93,
+            44.38,
+            259.26
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "truck",
+          "coco_category_id": 4,
+          "confidence": 0.06646,
+          "bbox_xyxy": [
+            672.6,
+            291.18,
+            719.58,
+            347.8
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.06174,
+          "bbox_xyxy": [
+            39.65,
+            152.07,
+            59.24,
+            180.4
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.06094,
+          "bbox_xyxy": [
+            473.11,
+            298.39,
+            499.09,
+            322.72
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.05346,
+          "bbox_xyxy": [
+            1211.14,
+            209.05,
+            1233.97,
+            242.71
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.05164,
+          "bbox_xyxy": [
+            14.23,
+            273.77,
+            47.23,
+            369.21
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 27.04,
+        "preprocess": 1.55,
+        "inference": 18.14,
+        "postprocess": 2.37
+      }
+    },
+    {
+      "image": "2fdcceaa-fff89b2a.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.93785,
+          "bbox_xyxy": [
+            310.84,
+            195.92,
+            426.17,
+            264.31
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.89528,
+          "bbox_xyxy": [
+            653.94,
+            182.69,
+            746.58,
+            255.89
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.87008,
+          "bbox_xyxy": [
+            393.87,
+            183.71,
+            460.96,
+            244.33
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.71119,
+          "bbox_xyxy": [
+            1218.04,
+            152.03,
+            1279.88,
+            260.35
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.68456,
+          "bbox_xyxy": [
+            463.86,
+            185.56,
+            506.75,
+            227.15
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.52265,
+          "bbox_xyxy": [
+            636.47,
+            183.84,
+            674.37,
+            242.06
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.3639,
+          "bbox_xyxy": [
+            447.56,
+            187.47,
+            485.3,
+            231.73
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.2594,
+          "bbox_xyxy": [
+            621.52,
+            184.2,
+            661.36,
+            232.73
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.12357,
+          "bbox_xyxy": [
+            594.65,
+            195.47,
+            615.09,
+            215.96
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.10425,
+          "bbox_xyxy": [
+            1047.57,
+            27.41,
+            1088.19,
+            44.52
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.08951,
+          "bbox_xyxy": [
+            552.8,
+            152.23,
+            572.51,
+            167.88
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.08609,
+          "bbox_xyxy": [
+            606.27,
+            196.65,
+            624.51,
+            221.71
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 28.32,
+        "preprocess": 1.11,
+        "inference": 18.95,
+        "postprocess": 3.14
+      }
+    },
+    {
+      "image": "503cfff6-b8366b99.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.9508,
+          "bbox_xyxy": [
+            0.24,
+            285.3,
+            288.44,
+            475.79
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.94126,
+          "bbox_xyxy": [
+            1002.06,
+            193.76,
+            1180.39,
+            295.34
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.93256,
+          "bbox_xyxy": [
+            692.49,
+            198.7,
+            822.06,
+            323.23
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.90731,
+          "bbox_xyxy": [
+            222.37,
+            265.57,
+            425.76,
+            377.56
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.89832,
+          "bbox_xyxy": [
+            584.08,
+            234.82,
+            647.61,
+            288.01
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.89814,
+          "bbox_xyxy": [
+            373.56,
+            255.8,
+            478.18,
+            335.02
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.89065,
+          "bbox_xyxy": [
+            789.09,
+            212.38,
+            858.95,
+            283.38
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.82642,
+          "bbox_xyxy": [
+            441.83,
+            250.17,
+            523.38,
+            311.06
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.77462,
+          "bbox_xyxy": [
+            1143.57,
+            201.28,
+            1279.95,
+            477.45
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.16631,
+          "bbox_xyxy": [
+            585.24,
+            153.26,
+            607.54,
+            173.55
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.07843,
+          "bbox_xyxy": [
+            502.52,
+            245.25,
+            536.13,
+            276.73
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.05195,
+          "bbox_xyxy": [
+            1128.68,
+            118.42,
+            1149.97,
+            137.53
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 26.63,
+        "preprocess": 1.22,
+        "inference": 18.45,
+        "postprocess": 2.46
+      }
+    },
+    {
+      "image": "534a95e5-0834f46b.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.94691,
+          "bbox_xyxy": [
+            870.99,
+            265.95,
+            1124.89,
+            392.47
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.94598,
+          "bbox_xyxy": [
+            1036.29,
+            257.73,
+            1280.0,
+            488.52
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.93573,
+          "bbox_xyxy": [
+            298.52,
+            247.39,
+            414.48,
+            333.03
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.93499,
+          "bbox_xyxy": [
+            0.1,
+            185.13,
+            273.25,
+            393.54
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.88417,
+          "bbox_xyxy": [
+            636.32,
+            273.48,
+            683.3,
+            309.53
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.7954,
+          "bbox_xyxy": [
+            589.35,
+            270.56,
+            620.24,
+            296.37
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.787,
+          "bbox_xyxy": [
+            512.68,
+            269.25,
+            553.24,
+            304.5
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.75362,
+          "bbox_xyxy": [
+            408.15,
+            246.97,
+            471.23,
+            307.77
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.50402,
+          "bbox_xyxy": [
+            770.28,
+            263.08,
+            792.55,
+            316.39
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.43321,
+          "bbox_xyxy": [
+            468.85,
+            262.91,
+            502.55,
+            296.37
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "truck",
+          "coco_category_id": 4,
+          "confidence": 0.25507,
+          "bbox_xyxy": [
+            512.91,
+            247.99,
+            553.41,
+            303.4
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.18985,
+          "bbox_xyxy": [
+            706.62,
+            200.38,
+            732.31,
+            214.39
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.17931,
+          "bbox_xyxy": [
+            1014.5,
+            239.03,
+            1043.01,
+            274.41
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.11005,
+          "bbox_xyxy": [
+            1211.24,
+            235.98,
+            1234.66,
+            269.62
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.10031,
+          "bbox_xyxy": [
+            568.12,
+            272.09,
+            591.15,
+            291.66
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.0679,
+          "bbox_xyxy": [
+            834.05,
+            261.34,
+            919.84,
+            329.1
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.06378,
+          "bbox_xyxy": [
+            744.78,
+            264.55,
+            761.12,
+            304.75
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.05707,
+          "bbox_xyxy": [
+            630.49,
+            176.34,
+            659.49,
+            196.4
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.05381,
+          "bbox_xyxy": [
+            818.27,
+            266.5,
+            837.59,
+            310.63
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.05154,
+          "bbox_xyxy": [
+            941.52,
+            247.06,
+            962.41,
+            272.63
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 24.65,
+        "preprocess": 1.12,
+        "inference": 16.77,
+        "postprocess": 2.26
+      }
+    },
+    {
+      "image": "53773fdf-311fd624.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.93377,
+          "bbox_xyxy": [
+            275.6,
+            329.88,
+            379.74,
+            396.98
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.91726,
+          "bbox_xyxy": [
+            844.91,
+            336.91,
+            961.26,
+            382.22
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.87973,
+          "bbox_xyxy": [
+            469.6,
+            332.56,
+            523.51,
+            375.85
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.86089,
+          "bbox_xyxy": [
+            426.06,
+            331.76,
+            460.92,
+            361.88
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.76144,
+          "bbox_xyxy": [
+            1166.78,
+            336.14,
+            1280.0,
+            392.1
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.75195,
+          "bbox_xyxy": [
+            1039.29,
+            338.75,
+            1120.59,
+            386.43
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.71762,
+          "bbox_xyxy": [
+            236.69,
+            327.43,
+            292.26,
+            361.02
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.69674,
+          "bbox_xyxy": [
+            1118.16,
+            325.85,
+            1174.73,
+            369.86
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.6415,
+          "bbox_xyxy": [
+            0.0,
+            231.99,
+            32.56,
+            248.11
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.64026,
+          "bbox_xyxy": [
+            0.4,
+            335.6,
+            100.44,
+            379.99
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.56928,
+          "bbox_xyxy": [
+            159.18,
+            188.18,
+            175.66,
+            222.78
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.52787,
+          "bbox_xyxy": [
+            182.4,
+            190.31,
+            197.19,
+            224.91
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.47429,
+          "bbox_xyxy": [
+            945.02,
+            327.55,
+            1005.56,
+            365.03
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.37693,
+          "bbox_xyxy": [
+            525.95,
+            332.21,
+            546.4,
+            350.92
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.37628,
+          "bbox_xyxy": [
+            457.44,
+            333.89,
+            478.95,
+            356.61
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.30747,
+          "bbox_xyxy": [
+            1249.65,
+            335.83,
+            1280.0,
+            389.26
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.27701,
+          "bbox_xyxy": [
+            144.37,
+            265.77,
+            159.13,
+            288.09
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.23713,
+          "bbox_xyxy": [
+            531.44,
+            273.08,
+            556.01,
+            284.18
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.20324,
+          "bbox_xyxy": [
+            365.24,
+            335.44,
+            393.1,
+            356.29
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.17557,
+          "bbox_xyxy": [
+            395.69,
+            330.28,
+            413.5,
+            349.31
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.1452,
+          "bbox_xyxy": [
+            719.1,
+            329.53,
+            770.35,
+            348.46
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.12984,
+          "bbox_xyxy": [
+            515.07,
+            258.69,
+            529.73,
+            279.11
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.12918,
+          "bbox_xyxy": [
+            508.45,
+            332.25,
+            529.02,
+            354.47
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.10326,
+          "bbox_xyxy": [
+            745.91,
+            232.29,
+            761.32,
+            258.91
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.09639,
+          "bbox_xyxy": [
+            726.56,
+            231.97,
+            746.49,
+            260.02
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.09489,
+          "bbox_xyxy": [
+            74.8,
+            193.52,
+            90.25,
+            217.39
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.09236,
+          "bbox_xyxy": [
+            394.93,
+            331.68,
+            420.23,
+            357.07
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.09177,
+          "bbox_xyxy": [
+            1067.52,
+            326.04,
+            1122.29,
+            373.79
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.08884,
+          "bbox_xyxy": [
+            664.71,
+            323.69,
+            733.88,
+            357.69
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.08868,
+          "bbox_xyxy": [
+            467.19,
+            256.81,
+            480.73,
+            279.64
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.07025,
+          "bbox_xyxy": [
+            774.77,
+            331.45,
+            828.42,
+            360.24
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.06347,
+          "bbox_xyxy": [
+            1175.12,
+            334.65,
+            1225.81,
+            365.23
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.05257,
+          "bbox_xyxy": [
+            519.3,
+            333.87,
+            537.6,
+            351.4
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.0511,
+          "bbox_xyxy": [
+            244.23,
+            300.99,
+            268.28,
+            322.69
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 29.73,
+        "preprocess": 1.12,
+        "inference": 20.35,
+        "postprocess": 3.16
+      }
+    },
+    {
+      "image": "55ff5c02-03476731.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.95312,
+          "bbox_xyxy": [
+            969.28,
+            369.58,
+            1280.0,
+            568.21
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.92846,
+          "bbox_xyxy": [
+            618.02,
+            369.78,
+            716.89,
+            449.45
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.92095,
+          "bbox_xyxy": [
+            767.77,
+            366.07,
+            859.15,
+            438.91
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.91286,
+          "bbox_xyxy": [
+            71.68,
+            377.25,
+            229.78,
+            455.13
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.84501,
+          "bbox_xyxy": [
+            0.0,
+            377.82,
+            77.94,
+            476.24
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.73976,
+          "bbox_xyxy": [
+            852.73,
+            291.01,
+            878.65,
+            301.77
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.72548,
+          "bbox_xyxy": [
+            312.1,
+            375.9,
+            386.25,
+            431.8
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.60712,
+          "bbox_xyxy": [
+            510.33,
+            373.34,
+            548.06,
+            402.0
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.56708,
+          "bbox_xyxy": [
+            440.52,
+            314.17,
+            463.32,
+            324.84
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.55372,
+          "bbox_xyxy": [
+            323.53,
+            280.31,
+            351.47,
+            310.46
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.5225,
+          "bbox_xyxy": [
+            755.69,
+            295.24,
+            817.11,
+            311.58
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.412,
+          "bbox_xyxy": [
+            501.5,
+            312.48,
+            545.77,
+            326.66
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.41157,
+          "bbox_xyxy": [
+            839.59,
+            314.74,
+            865.12,
+            349.08
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.36189,
+          "bbox_xyxy": [
+            853.07,
+            330.13,
+            878.39,
+            358.93
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.35269,
+          "bbox_xyxy": [
+            223.12,
+            379.01,
+            320.05,
+            439.39
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.3039,
+          "bbox_xyxy": [
+            851.45,
+            298.74,
+            875.3,
+            306.24
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.28034,
+          "bbox_xyxy": [
+            915.4,
+            329.74,
+            931.74,
+            338.63
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.22305,
+          "bbox_xyxy": [
+            745.17,
+            373.97,
+            780.79,
+            402.01
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.22118,
+          "bbox_xyxy": [
+            910.67,
+            378.56,
+            976.91,
+            408.3
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.22071,
+          "bbox_xyxy": [
+            438.32,
+            307.8,
+            463.15,
+            323.22
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.16506,
+          "bbox_xyxy": [
+            719.18,
+            375.59,
+            748.75,
+            396.78
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.10618,
+          "bbox_xyxy": [
+            687.83,
+            347.66,
+            703.84,
+            357.19
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 28.0,
+        "preprocess": 1.34,
+        "inference": 19.69,
+        "postprocess": 2.24
+      }
+    },
+    {
+      "image": "595f85ea-fad38b45.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.95026,
+          "bbox_xyxy": [
+            391.99,
+            336.38,
+            528.32,
+            448.27
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.81895,
+          "bbox_xyxy": [
+            1014.23,
+            358.09,
+            1050.36,
+            435.21
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.80577,
+          "bbox_xyxy": [
+            1228.95,
+            367.15,
+            1272.52,
+            462.91
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.79623,
+          "bbox_xyxy": [
+            328.62,
+            336.87,
+            379.45,
+            383.3
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.74258,
+          "bbox_xyxy": [
+            55.94,
+            300.91,
+            95.12,
+            398.82
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.72003,
+          "bbox_xyxy": [
+            1087.09,
+            349.12,
+            1138.73,
+            472.48
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.71625,
+          "bbox_xyxy": [
+            852.46,
+            350.61,
+            877.76,
+            414.74
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.63077,
+          "bbox_xyxy": [
+            954.33,
+            355.92,
+            985.43,
+            419.62
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.57787,
+          "bbox_xyxy": [
+            219.68,
+            330.49,
+            242.33,
+            389.68
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.49598,
+          "bbox_xyxy": [
+            1048.9,
+            187.15,
+            1072.11,
+            228.29
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.47695,
+          "bbox_xyxy": [
+            527.14,
+            345.25,
+            559.34,
+            378.82
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.292,
+          "bbox_xyxy": [
+            773.68,
+            199.97,
+            787.42,
+            239.37
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.29147,
+          "bbox_xyxy": [
+            885.69,
+            365.2,
+            909.22,
+            411.1
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.2098,
+          "bbox_xyxy": [
+            296.93,
+            338.83,
+            311.89,
+            370.37
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.20459,
+          "bbox_xyxy": [
+            182.86,
+            238.64,
+            221.23,
+            251.12
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.20288,
+          "bbox_xyxy": [
+            26.51,
+            308.29,
+            56.59,
+            374.52
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.16161,
+          "bbox_xyxy": [
+            667.52,
+            354.71,
+            683.41,
+            384.68
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.10031,
+          "bbox_xyxy": [
+            861.12,
+            314.81,
+            888.84,
+            331.68
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.05802,
+          "bbox_xyxy": [
+            151.08,
+            244.61,
+            170.81,
+            264.99
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 28.68,
+        "preprocess": 1.21,
+        "inference": 19.77,
+        "postprocess": 2.62
+      }
+    },
+    {
+      "image": "5ce75c1d-17ee2e8a.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.96529,
+          "bbox_xyxy": [
+            781.94,
+            336.57,
+            1050.43,
+            539.96
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.94779,
+          "bbox_xyxy": [
+            524.63,
+            369.33,
+            646.56,
+            468.48
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.94308,
+          "bbox_xyxy": [
+            311.93,
+            369.61,
+            423.24,
+            439.36
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.6994,
+          "bbox_xyxy": [
+            672.43,
+            364.61,
+            731.06,
+            403.58
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.56215,
+          "bbox_xyxy": [
+            36.91,
+            360.39,
+            67.55,
+            429.89
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.4256,
+          "bbox_xyxy": [
+            409.82,
+            365.38,
+            463.5,
+            404.39
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.31979,
+          "bbox_xyxy": [
+            485.11,
+            367.08,
+            517.25,
+            389.76
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.28418,
+          "bbox_xyxy": [
+            453.89,
+            370.27,
+            486.23,
+            395.21
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.23306,
+          "bbox_xyxy": [
+            1045.59,
+            376.92,
+            1099.33,
+            473.06
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.17744,
+          "bbox_xyxy": [
+            191.03,
+            293.63,
+            216.55,
+            327.98
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.16028,
+          "bbox_xyxy": [
+            75.62,
+            116.31,
+            105.42,
+            171.54
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.11909,
+          "bbox_xyxy": [
+            1205.09,
+            391.05,
+            1258.07,
+            512.33
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.07251,
+          "bbox_xyxy": [
+            199.59,
+            364.76,
+            228.07,
+            436.18
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.06919,
+          "bbox_xyxy": [
+            644.95,
+            366.64,
+            672.42,
+            393.13
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.05956,
+          "bbox_xyxy": [
+            766.75,
+            355.59,
+            784.48,
+            407.85
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 32.95,
+        "preprocess": 1.22,
+        "inference": 24.18,
+        "postprocess": 2.79
+      }
+    },
+    {
+      "image": "5ce75c1d-cb28051b.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.93192,
+          "bbox_xyxy": [
+            455.74,
+            374.88,
+            584.95,
+            483.84
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.90513,
+          "bbox_xyxy": [
+            650.67,
+            379.02,
+            756.54,
+            462.53
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.81591,
+          "bbox_xyxy": [
+            127.85,
+            366.94,
+            216.9,
+            428.02
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.70217,
+          "bbox_xyxy": [
+            626.54,
+            383.35,
+            677.1,
+            445.03
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.60541,
+          "bbox_xyxy": [
+            927.98,
+            363.0,
+            985.83,
+            500.36
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.54553,
+          "bbox_xyxy": [
+            350.89,
+            381.59,
+            402.48,
+            413.34
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.48751,
+          "bbox_xyxy": [
+            410.99,
+            380.2,
+            454.67,
+            412.88
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.19681,
+          "bbox_xyxy": [
+            650.31,
+            330.37,
+            673.73,
+            340.08
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.18146,
+          "bbox_xyxy": [
+            0.07,
+            366.19,
+            29.88,
+            446.36
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.13974,
+          "bbox_xyxy": [
+            53.67,
+            365.58,
+            80.98,
+            433.8
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.09906,
+          "bbox_xyxy": [
+            594.82,
+            310.62,
+            617.99,
+            326.82
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.06652,
+          "bbox_xyxy": [
+            849.52,
+            377.73,
+            916.65,
+            432.6
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 34.49,
+        "preprocess": 1.15,
+        "inference": 25.84,
+        "postprocess": 2.81
+      }
+    },
+    {
+      "image": "a24db2a0-a692f61e.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.8816,
+          "bbox_xyxy": [
+            1238.9,
+            428.18,
+            1280.0,
+            462.1
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.81689,
+          "bbox_xyxy": [
+            1191.21,
+            425.13,
+            1235.31,
+            452.13
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.80267,
+          "bbox_xyxy": [
+            957.68,
+            415.93,
+            1017.58,
+            446.76
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.79571,
+          "bbox_xyxy": [
+            736.94,
+            405.82,
+            802.28,
+            428.98
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.7604,
+          "bbox_xyxy": [
+            241.76,
+            398.82,
+            313.88,
+            421.25
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.75657,
+          "bbox_xyxy": [
+            456.54,
+            403.21,
+            511.37,
+            423.81
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.70521,
+          "bbox_xyxy": [
+            632.04,
+            405.56,
+            686.57,
+            427.13
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.62309,
+          "bbox_xyxy": [
+            839.05,
+            400.27,
+            900.84,
+            425.91
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.56272,
+          "bbox_xyxy": [
+            505.93,
+            400.45,
+            563.93,
+            421.71
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.49824,
+          "bbox_xyxy": [
+            468.71,
+            294.86,
+            481.64,
+            324.7
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.49805,
+          "bbox_xyxy": [
+            673.56,
+            401.82,
+            728.09,
+            424.4
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.33091,
+          "bbox_xyxy": [
+            1079.83,
+            405.62,
+            1140.75,
+            438.5
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.18591,
+          "bbox_xyxy": [
+            221.78,
+            364.89,
+            247.08,
+            386.32
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.17053,
+          "bbox_xyxy": [
+            887.04,
+            405.54,
+            915.6,
+            424.28
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic sign",
+          "coco_category_id": 10,
+          "confidence": 0.05197,
+          "bbox_xyxy": [
+            987.37,
+            356.4,
+            999.49,
+            372.49
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.05011,
+          "bbox_xyxy": [
+            1227.71,
+            429.06,
+            1253.25,
+            455.87
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 33.85,
+        "preprocess": 1.77,
+        "inference": 23.0,
+        "postprocess": 3.59
+      }
+    }
+  ]
+}

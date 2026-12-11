@@ -1,0 +1,2621 @@
+{
+  "model_id": "B0",
+  "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+  "weights": "I:\\downloads\\vinuni AA\\A-003\\prelabel-YOLO\\artifacts\\f-series\\deploy_pack_t1\\weights\\B0_yolo26n.pt",
+  "settings": {
+    "conf": 0.1,
+    "imgsz": 640,
+    "max_det": 300,
+    "device": "0"
+  },
+  "environment": {
+    "python": "3.12.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.11.0+cu128",
+    "ultralytics": "8.4.224",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+  },
+  "timing": {
+    "load_s": 3.736,
+    "warmup_s": 3.353,
+    "images": 12,
+    "errors": 0,
+    "inference_ms_median": 28.29,
+    "note": "load and warm-up excluded from inference; wall = predict() call per image"
+  },
+  "results": [
+    {
+      "image": "0c91b387-b565d397.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.8166,
+          "bbox_xyxy": [
+            697.9,
+            296.33,
+            887.75,
+            439.82
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.69367,
+          "bbox_xyxy": [
+            599.91,
+            306.1,
+            710.16,
+            379.18
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.60119,
+          "bbox_xyxy": [
+            128.56,
+            303.99,
+            237.03,
+            363.75
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.59074,
+          "bbox_xyxy": [
+            281.62,
+            305.22,
+            338.85,
+            339.93
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.43048,
+          "bbox_xyxy": [
+            485.89,
+            194.52,
+            512.22,
+            239.98
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.40919,
+          "bbox_xyxy": [
+            830.03,
+            299.89,
+            1176.6,
+            536.5
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.2339,
+          "bbox_xyxy": [
+            260.17,
+            174.31,
+            290.32,
+            225.27
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.23094,
+          "bbox_xyxy": [
+            528.87,
+            283.36,
+            590.57,
+            335.96
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.1202,
+          "bbox_xyxy": [
+            357.55,
+            301.04,
+            396.86,
+            328.77
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.10543,
+          "bbox_xyxy": [
+            448.9,
+            301.86,
+            478.25,
+            325.01
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.10052,
+          "bbox_xyxy": [
+            624.83,
+            143.11,
+            639.33,
+            189.33
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 50.09,
+        "preprocess": 1.35,
+        "inference": 13.84,
+        "postprocess": 1.88
+      }
+    },
+    {
+      "image": "1626d211-55f04691.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.80646,
+          "bbox_xyxy": [
+            0.76,
+            358.71,
+            269.07,
+            460.46
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.72498,
+          "bbox_xyxy": [
+            285.83,
+            349.07,
+            537.48,
+            446.28
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.50552,
+          "bbox_xyxy": [
+            1209.67,
+            347.9,
+            1231.15,
+            417.71
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.3666,
+          "bbox_xyxy": [
+            953.88,
+            110.21,
+            981.48,
+            168.6
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.32661,
+          "bbox_xyxy": [
+            627.94,
+            367.46,
+            682.46,
+            410.95
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.3103,
+          "bbox_xyxy": [
+            1225.98,
+            432.87,
+            1279.58,
+            476.67
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.30973,
+          "bbox_xyxy": [
+            181.6,
+            349.55,
+            292.44,
+            423.54
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.19028,
+          "bbox_xyxy": [
+            914.5,
+            116.59,
+            944.46,
+            179.68
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.18509,
+          "bbox_xyxy": [
+            599.52,
+            378.82,
+            632.87,
+            411.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.17472,
+          "bbox_xyxy": [
+            845.24,
+            358.44,
+            861.22,
+            410.75
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.14332,
+          "bbox_xyxy": [
+            417.88,
+            165.06,
+            446.74,
+            202.65
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.13271,
+          "bbox_xyxy": [
+            838.51,
+            355.74,
+            852.74,
+            407.98
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.10141,
+          "bbox_xyxy": [
+            1087.68,
+            353.83,
+            1111.86,
+            430.89
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 27.89,
+        "preprocess": 1.15,
+        "inference": 14.13,
+        "postprocess": 1.93
+      }
+    },
+    {
+      "image": "1c752ea4-99dfacb8.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.79131,
+          "bbox_xyxy": [
+            519.2,
+            308.06,
+            640.25,
+            394.32
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.70172,
+          "bbox_xyxy": [
+            409.49,
+            296.08,
+            484.44,
+            354.27
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "truck",
+          "coco_category_id": 4,
+          "confidence": 0.63449,
+          "bbox_xyxy": [
+            233.14,
+            241.71,
+            352.54,
+            342.95
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.59696,
+          "bbox_xyxy": [
+            727.02,
+            309.03,
+            773.36,
+            352.8
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.58117,
+          "bbox_xyxy": [
+            1158.14,
+            346.34,
+            1188.21,
+            412.81
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.55385,
+          "bbox_xyxy": [
+            842.3,
+            330.08,
+            932.54,
+            386.79
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.50139,
+          "bbox_xyxy": [
+            87.81,
+            279.85,
+            121.16,
+            366.27
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.48269,
+          "bbox_xyxy": [
+            118.01,
+            282.74,
+            216.91,
+            351.55
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.39528,
+          "bbox_xyxy": [
+            1041.03,
+            334.9,
+            1064.71,
+            387.71
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.37205,
+          "bbox_xyxy": [
+            1121.11,
+            343.88,
+            1141.82,
+            401.58
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.35793,
+          "bbox_xyxy": [
+            267.35,
+            108.18,
+            303.05,
+            154.38
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.34481,
+          "bbox_xyxy": [
+            671.35,
+            290.56,
+            729.66,
+            347.53
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.29236,
+          "bbox_xyxy": [
+            1079.64,
+            331.01,
+            1102.38,
+            397.03
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.28712,
+          "bbox_xyxy": [
+            304.57,
+            110.23,
+            325.48,
+            154.43
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "truck",
+          "coco_category_id": 4,
+          "confidence": 0.27008,
+          "bbox_xyxy": [
+            670.59,
+            292.82,
+            722.18,
+            345.34
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.23459,
+          "bbox_xyxy": [
+            386.22,
+            295.89,
+            419.34,
+            318.75
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.21469,
+          "bbox_xyxy": [
+            1048.6,
+            334.78,
+            1076.01,
+            389.71
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.21318,
+          "bbox_xyxy": [
+            824.57,
+            314.81,
+            849.86,
+            344.9
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.21305,
+          "bbox_xyxy": [
+            1015.96,
+            333.32,
+            1043.84,
+            383.6
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.21052,
+          "bbox_xyxy": [
+            1060.79,
+            335.68,
+            1081.44,
+            390.98
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.18109,
+          "bbox_xyxy": [
+            352.92,
+            293.19,
+            375.03,
+            311.65
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.15255,
+          "bbox_xyxy": [
+            1066.6,
+            332.15,
+            1094.1,
+            394.64
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.13015,
+          "bbox_xyxy": [
+            973.43,
+            163.44,
+            993.08,
+            200.24
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.12909,
+          "bbox_xyxy": [
+            26.56,
+            277.08,
+            122.72,
+            365.55
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.12468,
+          "bbox_xyxy": [
+            959.19,
+            168.63,
+            974.66,
+            200.54
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.11397,
+          "bbox_xyxy": [
+            176.55,
+            285.01,
+            231.21,
+            335.64
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.11353,
+          "bbox_xyxy": [
+            1226.92,
+            581.63,
+            1279.57,
+            633.61
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.10494,
+          "bbox_xyxy": [
+            475.53,
+            296.71,
+            501.87,
+            316.82
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 26.35,
+        "preprocess": 0.94,
+        "inference": 14.22,
+        "postprocess": 2.12
+      }
+    },
+    {
+      "image": "2fdcceaa-fff89b2a.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.77978,
+          "bbox_xyxy": [
+            311.12,
+            195.85,
+            424.03,
+            260.46
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.54246,
+          "bbox_xyxy": [
+            649.05,
+            185.11,
+            745.72,
+            255.51
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.49862,
+          "bbox_xyxy": [
+            1222.13,
+            157.25,
+            1279.5,
+            255.96
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.38143,
+          "bbox_xyxy": [
+            394.92,
+            188.43,
+            448.05,
+            240.2
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.25134,
+          "bbox_xyxy": [
+            466.48,
+            186.73,
+            501.07,
+            225.96
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.24959,
+          "bbox_xyxy": [
+            525.69,
+            201.71,
+            547.06,
+            216.55
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.24093,
+          "bbox_xyxy": [
+            639.57,
+            185.85,
+            677.56,
+            244.53
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.23773,
+          "bbox_xyxy": [
+            0.0,
+            463.99,
+            1280.0,
+            720.0
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.22435,
+          "bbox_xyxy": [
+            591.98,
+            195.22,
+            614.96,
+            215.71
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.19172,
+          "bbox_xyxy": [
+            612.52,
+            184.42,
+            657.73,
+            231.85
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.18074,
+          "bbox_xyxy": [
+            452.41,
+            189.58,
+            490.3,
+            231.8
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.10025,
+          "bbox_xyxy": [
+            482.23,
+            187.19,
+            520.22,
+            225.03
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 27.57,
+        "preprocess": 1.06,
+        "inference": 14.4,
+        "postprocess": 2.16
+      }
+    },
+    {
+      "image": "503cfff6-b8366b99.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.88602,
+          "bbox_xyxy": [
+            0.54,
+            286.55,
+            284.92,
+            460.8
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.81887,
+          "bbox_xyxy": [
+            692.29,
+            221.04,
+            819.58,
+            321.6
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.7695,
+          "bbox_xyxy": [
+            227.87,
+            268.08,
+            421.78,
+            369.28
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.47406,
+          "bbox_xyxy": [
+            584.57,
+            237.63,
+            645.99,
+            286.06
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.44763,
+          "bbox_xyxy": [
+            1145.33,
+            242.24,
+            1279.6,
+            427.56
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.43424,
+          "bbox_xyxy": [
+            1003.5,
+            195.26,
+            1183.45,
+            292.46
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.42519,
+          "bbox_xyxy": [
+            372.08,
+            257.46,
+            469.73,
+            328.79
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.41549,
+          "bbox_xyxy": [
+            791.73,
+            215.28,
+            859.02,
+            281.61
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.3632,
+          "bbox_xyxy": [
+            438.66,
+            250.66,
+            504.72,
+            306.54
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.19248,
+          "bbox_xyxy": [
+            586.69,
+            150.8,
+            608.77,
+            175.91
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.16479,
+          "bbox_xyxy": [
+            646.65,
+            146.45,
+            672.44,
+            184.43
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.11464,
+          "bbox_xyxy": [
+            1042.75,
+            116.76,
+            1074.82,
+            167.27
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 28.29,
+        "preprocess": 1.07,
+        "inference": 15.23,
+        "postprocess": 2.12
+      }
+    },
+    {
+      "image": "534a95e5-0834f46b.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.90096,
+          "bbox_xyxy": [
+            1038.15,
+            261.7,
+            1280.0,
+            480.76
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.81549,
+          "bbox_xyxy": [
+            871.36,
+            268.02,
+            1125.57,
+            391.71
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.74613,
+          "bbox_xyxy": [
+            295.91,
+            250.21,
+            413.68,
+            332.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.61467,
+          "bbox_xyxy": [
+            772.11,
+            266.2,
+            793.52,
+            315.29
+          ]
+        },
+        {
+          "class_id": 4,
+          "class_name": "bus",
+          "coco_category_id": 5,
+          "confidence": 0.60603,
+          "bbox_xyxy": [
+            0.58,
+            186.23,
+            272.22,
+            388.99
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.57194,
+          "bbox_xyxy": [
+            636.02,
+            272.15,
+            684.01,
+            307.94
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.56813,
+          "bbox_xyxy": [
+            468.03,
+            260.9,
+            508.74,
+            294.87
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.37779,
+          "bbox_xyxy": [
+            410.3,
+            250.19,
+            471.39,
+            303.11
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.31766,
+          "bbox_xyxy": [
+            836.11,
+            263.1,
+            905.56,
+            326.68
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.28754,
+          "bbox_xyxy": [
+            512.03,
+            252.92,
+            552.23,
+            300.85
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "truck",
+          "coco_category_id": 4,
+          "confidence": 0.2476,
+          "bbox_xyxy": [
+            0.83,
+            185.6,
+            272.78,
+            386.86
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "truck",
+          "coco_category_id": 4,
+          "confidence": 0.24155,
+          "bbox_xyxy": [
+            408.9,
+            250.05,
+            471.42,
+            302.81
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.23951,
+          "bbox_xyxy": [
+            589.93,
+            266.09,
+            615.75,
+            292.94
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.2389,
+          "bbox_xyxy": [
+            1016.55,
+            241.3,
+            1043.26,
+            272.84
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.17449,
+          "bbox_xyxy": [
+            569.81,
+            257.47,
+            597.88,
+            287.02
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.14865,
+          "bbox_xyxy": [
+            159.94,
+            138.64,
+            181.8,
+            172.06
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.13091,
+          "bbox_xyxy": [
+            0.4,
+            185.31,
+            273.24,
+            387.16
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "truck",
+          "coco_category_id": 4,
+          "confidence": 0.12519,
+          "bbox_xyxy": [
+            832.94,
+            261.75,
+            905.8,
+            327.92
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.12243,
+          "bbox_xyxy": [
+            7.1,
+            566.22,
+            1271.5,
+            720.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "truck",
+          "coco_category_id": 4,
+          "confidence": 0.11588,
+          "bbox_xyxy": [
+            511.92,
+            250.45,
+            550.55,
+            300.88
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.10396,
+          "bbox_xyxy": [
+            1212.74,
+            234.76,
+            1235.2,
+            265.27
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 28.35,
+        "preprocess": 1.02,
+        "inference": 14.68,
+        "postprocess": 2.01
+      }
+    },
+    {
+      "image": "53773fdf-311fd624.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.81258,
+          "bbox_xyxy": [
+            845.89,
+            336.41,
+            959.74,
+            381.16
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.71106,
+          "bbox_xyxy": [
+            277.32,
+            330.58,
+            381.03,
+            396.58
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.64307,
+          "bbox_xyxy": [
+            426.15,
+            335.47,
+            462.82,
+            360.61
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.57859,
+          "bbox_xyxy": [
+            1121.68,
+            326.56,
+            1174.16,
+            366.49
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.5676,
+          "bbox_xyxy": [
+            992.96,
+            334.0,
+            1120.5,
+            385.82
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.54464,
+          "bbox_xyxy": [
+            469.85,
+            335.41,
+            523.23,
+            375.99
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.51005,
+          "bbox_xyxy": [
+            1165.23,
+            336.71,
+            1278.93,
+            394.03
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.39036,
+          "bbox_xyxy": [
+            75.53,
+            193.74,
+            90.6,
+            224.0
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.38308,
+          "bbox_xyxy": [
+            144.3,
+            268.64,
+            158.49,
+            286.59
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.34269,
+          "bbox_xyxy": [
+            732.04,
+            232.21,
+            751.66,
+            259.42
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.34094,
+          "bbox_xyxy": [
+            73.98,
+            192.03,
+            92.55,
+            241.22
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.33065,
+          "bbox_xyxy": [
+            947.01,
+            328.63,
+            1000.97,
+            357.69
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.28434,
+          "bbox_xyxy": [
+            467.63,
+            258.78,
+            483.01,
+            279.07
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.28354,
+          "bbox_xyxy": [
+            392.94,
+            328.97,
+            421.95,
+            357.5
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.24773,
+          "bbox_xyxy": [
+            1183.51,
+            336.65,
+            1255.21,
+            366.33
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.21056,
+          "bbox_xyxy": [
+            162.01,
+            189.83,
+            192.4,
+            224.69
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.19762,
+          "bbox_xyxy": [
+            176.93,
+            190.41,
+            194.7,
+            222.19
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.18015,
+          "bbox_xyxy": [
+            159.78,
+            189.24,
+            174.87,
+            221.56
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.1785,
+          "bbox_xyxy": [
+            0.18,
+            332.71,
+            99.58,
+            377.95
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.16603,
+          "bbox_xyxy": [
+            990.8,
+            353.1,
+            1018.57,
+            381.7
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.15757,
+          "bbox_xyxy": [
+            516.16,
+            259.23,
+            527.52,
+            275.97
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.1346,
+          "bbox_xyxy": [
+            766.71,
+            332.4,
+            797.59,
+            358.18
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.13032,
+          "bbox_xyxy": [
+            464.95,
+            338.88,
+            490.48,
+            372.67
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.12564,
+          "bbox_xyxy": [
+            238.6,
+            328.33,
+            289.9,
+            361.38
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.11775,
+          "bbox_xyxy": [
+            362.77,
+            330.47,
+            389.15,
+            358.65
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.10135,
+          "bbox_xyxy": [
+            730.99,
+            332.76,
+            770.69,
+            353.85
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 28.96,
+        "preprocess": 1.29,
+        "inference": 15.34,
+        "postprocess": 2.23
+      }
+    },
+    {
+      "image": "55ff5c02-03476731.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.87783,
+          "bbox_xyxy": [
+            970.41,
+            372.54,
+            1279.54,
+            561.08
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.76014,
+          "bbox_xyxy": [
+            0.31,
+            381.5,
+            77.29,
+            467.64
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.68069,
+          "bbox_xyxy": [
+            74.72,
+            376.87,
+            227.17,
+            452.78
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.56475,
+          "bbox_xyxy": [
+            615.52,
+            371.68,
+            749.0,
+            450.9
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.47625,
+          "bbox_xyxy": [
+            770.66,
+            365.45,
+            858.24,
+            436.11
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.29267,
+          "bbox_xyxy": [
+            509.72,
+            374.23,
+            546.64,
+            402.68
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.20672,
+          "bbox_xyxy": [
+            312.76,
+            379.04,
+            389.29,
+            430.31
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.19287,
+          "bbox_xyxy": [
+            563.2,
+            302.0,
+            585.41,
+            324.85
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.1711,
+          "bbox_xyxy": [
+            223.66,
+            382.49,
+            284.7,
+            439.06
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.14003,
+          "bbox_xyxy": [
+            234.51,
+            380.07,
+            334.43,
+            432.54
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.13947,
+          "bbox_xyxy": [
+            531.25,
+            626.96,
+            572.06,
+            698.34
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.138,
+          "bbox_xyxy": [
+            909.63,
+            378.96,
+            984.96,
+            408.24
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.11026,
+          "bbox_xyxy": [
+            691.34,
+            278.34,
+            712.35,
+            309.31
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 27.99,
+        "preprocess": 1.04,
+        "inference": 15.36,
+        "postprocess": 2.11
+      }
+    },
+    {
+      "image": "595f85ea-fad38b45.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.79276,
+          "bbox_xyxy": [
+            392.11,
+            337.93,
+            526.9,
+            447.86
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.65702,
+          "bbox_xyxy": [
+            1231.21,
+            375.07,
+            1271.47,
+            460.89
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.62699,
+          "bbox_xyxy": [
+            1016.09,
+            358.09,
+            1046.86,
+            432.73
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.58614,
+          "bbox_xyxy": [
+            1050.41,
+            187.22,
+            1072.08,
+            227.01
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.55699,
+          "bbox_xyxy": [
+            1088.38,
+            352.51,
+            1130.84,
+            472.39
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.52972,
+          "bbox_xyxy": [
+            59.95,
+            304.1,
+            93.0,
+            397.65
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.52901,
+          "bbox_xyxy": [
+            330.46,
+            337.24,
+            382.43,
+            383.24
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.50117,
+          "bbox_xyxy": [
+            855.52,
+            351.87,
+            876.0,
+            412.26
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.4683,
+          "bbox_xyxy": [
+            955.23,
+            356.93,
+            984.43,
+            420.28
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.38082,
+          "bbox_xyxy": [
+            526.7,
+            344.72,
+            559.23,
+            376.94
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.25944,
+          "bbox_xyxy": [
+            220.6,
+            335.18,
+            240.48,
+            390.49
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.25457,
+          "bbox_xyxy": [
+            351.71,
+            263.64,
+            368.1,
+            307.93
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.21312,
+          "bbox_xyxy": [
+            799.47,
+            365.63,
+            819.27,
+            410.61
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.20009,
+          "bbox_xyxy": [
+            933.15,
+            226.55,
+            947.08,
+            252.6
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.18384,
+          "bbox_xyxy": [
+            668.25,
+            354.35,
+            682.93,
+            383.35
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.15111,
+          "bbox_xyxy": [
+            161.89,
+            294.58,
+            182.43,
+            314.17
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.14089,
+          "bbox_xyxy": [
+            763.38,
+            361.65,
+            779.67,
+            405.08
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.12931,
+          "bbox_xyxy": [
+            249.93,
+            327.21,
+            305.87,
+            365.78
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.12478,
+          "bbox_xyxy": [
+            1002.4,
+            202.4,
+            1020.08,
+            235.18
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.12302,
+          "bbox_xyxy": [
+            805.98,
+            362.16,
+            828.03,
+            410.3
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.12015,
+          "bbox_xyxy": [
+            165.66,
+            294.8,
+            190.78,
+            319.25
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.11279,
+          "bbox_xyxy": [
+            403.17,
+            217.3,
+            417.32,
+            238.97
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.10809,
+          "bbox_xyxy": [
+            248.61,
+            332.57,
+            272.88,
+            361.1
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.10771,
+          "bbox_xyxy": [
+            355.07,
+            299.29,
+            369.45,
+            313.43
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.10359,
+          "bbox_xyxy": [
+            865.46,
+            315.23,
+            888.06,
+            332.3
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.10269,
+          "bbox_xyxy": [
+            156.18,
+            243.76,
+            186.64,
+            263.51
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.10073,
+          "bbox_xyxy": [
+            154.46,
+            244.74,
+            193.32,
+            311.46
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 35.04,
+        "preprocess": 1.28,
+        "inference": 21.45,
+        "postprocess": 2.78
+      }
+    },
+    {
+      "image": "5ce75c1d-17ee2e8a.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.89288,
+          "bbox_xyxy": [
+            781.26,
+            370.87,
+            1050.76,
+            537.84
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.78093,
+          "bbox_xyxy": [
+            527.52,
+            369.97,
+            645.68,
+            460.83
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.76229,
+          "bbox_xyxy": [
+            311.57,
+            369.81,
+            422.44,
+            437.24
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.50169,
+          "bbox_xyxy": [
+            1206.94,
+            389.23,
+            1254.65,
+            511.74
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.45295,
+          "bbox_xyxy": [
+            37.14,
+            360.34,
+            67.51,
+            430.07
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.3238,
+          "bbox_xyxy": [
+            1045.81,
+            377.99,
+            1096.35,
+            463.78
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.27813,
+          "bbox_xyxy": [
+            672.29,
+            364.86,
+            734.03,
+            400.44
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.24463,
+          "bbox_xyxy": [
+            185.73,
+            209.85,
+            216.67,
+            259.2
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.21021,
+          "bbox_xyxy": [
+            378.63,
+            6.39,
+            444.02,
+            57.14
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.16947,
+          "bbox_xyxy": [
+            75.01,
+            135.78,
+            104.43,
+            174.6
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.16302,
+          "bbox_xyxy": [
+            183.36,
+            363.6,
+            207.55,
+            430.88
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.14097,
+          "bbox_xyxy": [
+            476.45,
+            365.51,
+            519.57,
+            390.28
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.11635,
+          "bbox_xyxy": [
+            670.92,
+            366.16,
+            696.76,
+            394.46
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.10999,
+          "bbox_xyxy": [
+            619.57,
+            360.69,
+            658.95,
+            389.12
+          ]
+        },
+        {
+          "class_id": 8,
+          "class_name": "traffic light",
+          "coco_category_id": 9,
+          "confidence": 0.10771,
+          "bbox_xyxy": [
+            274.54,
+            70.6,
+            303.79,
+            104.38
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 31.77,
+        "preprocess": 1.28,
+        "inference": 17.25,
+        "postprocess": 2.03
+      }
+    },
+    {
+      "image": "5ce75c1d-cb28051b.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.69889,
+          "bbox_xyxy": [
+            460.07,
+            387.24,
+            584.01,
+            470.73
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pedestrian",
+          "coco_category_id": 1,
+          "confidence": 0.6388,
+          "bbox_xyxy": [
+            930.85,
+            361.65,
+            984.41,
+            495.28
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.63104,
+          "bbox_xyxy": [
+            127.01,
+            367.38,
+            214.93,
+            427.14
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.40393,
+          "bbox_xyxy": [
+            661.34,
+            380.22,
+            753.32,
+            458.84
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.32196,
+          "bbox_xyxy": [
+            628.46,
+            383.3,
+            679.83,
+            442.99
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.15537,
+          "bbox_xyxy": [
+            409.81,
+            376.85,
+            461.72,
+            409.07
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.14139,
+          "bbox_xyxy": [
+            354.44,
+            385.94,
+            398.09,
+            412.84
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.13056,
+          "bbox_xyxy": [
+            63.04,
+            381.37,
+            131.52,
+            430.68
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.12807,
+          "bbox_xyxy": [
+            445.82,
+            374.08,
+            471.18,
+            397.66
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.11309,
+          "bbox_xyxy": [
+            627.79,
+            399.14,
+            663.69,
+            441.11
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 26.93,
+        "preprocess": 0.98,
+        "inference": 14.38,
+        "postprocess": 2.07
+      }
+    },
+    {
+      "image": "a24db2a0-a692f61e.jpg",
+      "width": 1280,
+      "height": 720,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.58895,
+          "bbox_xyxy": [
+            1236.65,
+            429.36,
+            1279.16,
+            459.59
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.56443,
+          "bbox_xyxy": [
+            957.37,
+            416.46,
+            1016.56,
+            445.32
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.5449,
+          "bbox_xyxy": [
+            738.49,
+            409.31,
+            803.05,
+            428.98
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.53134,
+          "bbox_xyxy": [
+            631.06,
+            406.1,
+            687.23,
+            426.32
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.45667,
+          "bbox_xyxy": [
+            243.94,
+            398.71,
+            312.11,
+            420.81
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.3921,
+          "bbox_xyxy": [
+            455.09,
+            402.84,
+            512.63,
+            420.44
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.35022,
+          "bbox_xyxy": [
+            1193.6,
+            426.8,
+            1235.22,
+            451.11
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.25672,
+          "bbox_xyxy": [
+            838.33,
+            402.67,
+            896.42,
+            425.3
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.24245,
+          "bbox_xyxy": [
+            674.61,
+            401.27,
+            722.61,
+            425.0
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.21341,
+          "bbox_xyxy": [
+            507.63,
+            399.79,
+            565.04,
+            418.65
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.1663,
+          "bbox_xyxy": [
+            455.11,
+            399.65,
+            564.33,
+            422.22
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.15916,
+          "bbox_xyxy": [
+            1136.54,
+            419.05,
+            1198.86,
+            446.37
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.12895,
+          "bbox_xyxy": [
+            1193.69,
+            427.62,
+            1279.39,
+            458.02
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.11609,
+          "bbox_xyxy": [
+            1077.92,
+            412.59,
+            1124.75,
+            437.54
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "coco_category_id": 3,
+          "confidence": 0.11355,
+          "bbox_xyxy": [
+            876.95,
+            408.29,
+            916.19,
+            424.48
+          ]
+        }
+      ],
+      "timing_ms": {
+        "wall": 27.59,
+        "preprocess": 0.97,
+        "inference": 14.55,
+        "postprocess": 1.9
+      }
+    }
+  ]
+}

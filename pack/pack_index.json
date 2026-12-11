@@ -1,0 +1,41 @@
+{
+  "generated_by": "scripts/sync-pack.mjs",
+  "synced_at": "2026-12-09T15:13:34.002Z",
+  "manifest_checked": 46,
+  "manifest_mismatch": [],
+  "images": [
+    "0c91b387-b565d397.jpg",
+    "1626d211-55f04691.jpg",
+    "1c752ea4-99dfacb8.jpg",
+    "2fdcceaa-fff89b2a.jpg",
+    "503cfff6-b8366b99.jpg",
+    "534a95e5-0834f46b.jpg",
+    "53773fdf-311fd624.jpg",
+    "55ff5c02-03476731.jpg",
+    "595f85ea-fad38b45.jpg",
+    "5ce75c1d-17ee2e8a.jpg",
+    "5ce75c1d-cb28051b.jpg",
+    "a24db2a0-a692f61e.jpg"
+  ],
+  "gt_labels": [
+    "0c91b387-b565d397.txt",
+    "1626d211-55f04691.txt",
+    "1c752ea4-99dfacb8.txt",
+    "2fdcceaa-fff89b2a.txt",
+    "503cfff6-b8366b99.txt",
+    "534a95e5-0834f46b.txt",
+    "53773fdf-311fd624.txt",
+    "55ff5c02-03476731.txt",
+    "595f85ea-fad38b45.txt",
+    "5ce75c1d-17ee2e8a.txt",
+    "5ce75c1d-cb28051b.txt",
+    "a24db2a0-a692f61e.txt"
+  ],
+  "sample_predictions": [
+    "B0.json",
+    "F0.json",
+    "F1.json",
+    "F2.json",
+    "F3.json"
+  ]
+}
